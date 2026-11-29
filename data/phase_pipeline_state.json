@@ -1,28 +1,22 @@
 {
-  "started_at": "2026-11-28T11:27:41.100284+00:00",
+  "started_at": "2026-11-29T11:36:17.765104+00:00",
   "status": "COMPLETE WITH WARNINGS",
   "registry_companies": 717,
-  "scope": "Industry Phase 2/3 records updated since 2024-11-28",
+  "scope": "Industry Phase 2/3 records updated since 2024-11-29",
   "source_max_age_days": 180,
   "studies_scanned": 15516,
   "matched_trials": 3733,
   "pages_scanned": 16,
   "complete": true,
   "errors": [],
-  "new_master_programs": [
-    {
-      "ticker": "IONS",
-      "drug": "Donidalorsen",
-      "nct_id": "NCT05392114"
-    }
-  ],
-  "finished_at": "2026-11-28T11:30:32.836319+00:00",
+  "new_master_programs": [],
+  "finished_at": "2026-11-29T11:39:13.104485+00:00",
   "stored_trials": 7466,
   "phase2_programs": 986,
   "master_programs": 134,
-  "review_trials": 3127,
-  "market_cap_verified_tickers": 415,
+  "review_trials": 3128,
+  "market_cap_verified_tickers": 414,
   "market_cap_listing_excluded_tickers": 1,
   "market_cap_source_unavailable": 6,
-  "market_cap_recent_cache_retained": 1
+  "market_cap_recent_cache_retained": 0
 }
