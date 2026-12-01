@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-11-30T13:06:51.519512+00:00",
-  "latest_run_id": 46423536874,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46423536874",
-  "latest_run_started_at_utc": "2026-11-30T12:57:08Z",
+  "updated_at_utc": "2026-12-01T20:35:53.384411+00:00",
+  "latest_run_id": 46737823206,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46737823206",
+  "latest_run_started_at_utc": "2026-12-01T20:27:00Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
-  "status": "FAILED",
+  "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-11-30T13:06:51.519529+00:00",
-    "artifact_integrity": "ISSUES",
+    "checked_at_utc": "2026-12-01T20:35:53.384426+00:00",
+    "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
   },
@@ -19,73 +19,82 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 46423536874,
+      "run_id": 46737823206,
       "new_records": null,
-      "changed_trials_this_execution": 0,
+      "changed_trials_this_execution": 79,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11702,
-        "tracked_trials_total": 11702,
+        "tracked_trials_checked": 11704,
+        "tracked_trials_total": 11704,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-11-30T13:02:50.709408+00:00",
+      "collected_at_utc": "2026-12-01T20:31:46.589387+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46423536874"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46737823206"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
-      "status": "FAILED",
+      "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 46423536874,
+      "run_id": 46737823206,
       "new_records": null,
       "changed_trials_this_execution": null,
-      "errors_count": 1,
+      "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 28000,
-        "matched_trials": 5815,
+        "studies_checked": 15515,
+        "matched_trials": 3734,
         "registry_companies": 717,
         "market_cap_source_unavailable": 7
       },
-      "collector_status": "PARTIAL",
-      "collected_at_utc": "2026-11-30T13:06:31.402441+00:00",
+      "collector_status": "COMPLETE WITH WARNINGS",
+      "collected_at_utc": "2026-12-01T20:34:49.310671+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46423536874"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46737823206"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 46257640051,
-      "new_records": 0,
+      "run_id": 46737823206,
+      "new_records": 1,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 4077,
-        "matched_posted_results": 102,
+        "studies_checked": 4086,
+        "matched_posted_results": 103,
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-11-29T11:39:55.164735+00:00",
-      "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46257640051"
+      "collected_at_utc": "2026-12-01T20:35:18.129375+00:00",
+      "new_record_details": [
+        {
+          "ticker": "PFE",
+          "drug": "HZ/su VACCINE | RESPIRATORY SYNCYTIAL VIRUS PREFUSION F SUBUNIT VACCINE",
+          "nct_id": "NCT06890416",
+          "results_posted_at": "2026-12-01",
+          "source_url": "https://clinicaltrials.gov/study/NCT06890416",
+          "verification_status": "DRUG_IDENTITY_REVIEW"
+        }
+      ],
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46737823206"
     }
   ],
   "metrics": {
     "new_records": null,
     "changed_trials": null,
-    "errors": 1
+    "errors": 0
   },
   "missing_required_source_families": [
     "FDA regulatory decision/date verification",
@@ -96,6 +105,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 46737823206,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46737823206",
+      "started_at_utc": "2026-12-01T20:27:00Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 46423536874,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46423536874",
@@ -380,16 +399,6 @@
       "run_id": 41577017805,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/41577017805",
       "started_at_utc": "2026-11-03T04:15:11Z",
-      "run_conclusion": null,
-      "status": "PARTIAL",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 0
-    },
-    {
-      "run_id": 41387408733,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/41387408733",
-      "started_at_utc": "2026-11-02T04:15:11Z",
       "run_conclusion": null,
       "status": "PARTIAL",
       "new_records": null,
