@@ -1,6 +1,6 @@
 {
   "schemaVersion": "p3-full-pool-discovery-v1",
-  "asOf": "2026-11-29T21:15:04.546474+00:00",
+  "asOf": "2026-12-01T03:45:29.052052+00:00",
   "status": "COMPLETE",
   "sources": {
     "pool": "Google Master Trials (Published)",
@@ -10,8 +10,8 @@
     "regulatory": "new-platform/backend/app/phase3_curated_announcements.json"
   },
   "counts": {
-    "REGISTRY_RECORDS_RETURNED": 2535,
-    "NOT_PHASE3": 1830,
+    "REGISTRY_RECORDS_RETURNED": 2538,
+    "NOT_PHASE3": 1833,
     "PHASE3": 705,
     "REGISTRY_RESULTS_POSTED": 332,
     "POST_PHASE3_NEEDS_REVIEWED_FDA_APPLICATION_PATH": 323,
@@ -19,19 +19,19 @@
     "ALREADY_P3_POST_DATA": 26,
     "ISSUER_RESULT_LEAD": 8,
     "POOL_RECORDS": 11648,
-    "CAP_ELIGIBLE": 2535,
+    "CAP_ELIGIBLE": 2538,
     "EXISTING_P3": 32,
     "REVIEW_QUEUE": 323,
     "REVIEW_POSTED_2025_OR_LATER": 57,
     "REVIEW_TERMINATED": 66,
-    "REVIEWED_FDA_STAGE_CATALOG": 8,
+    "REVIEWED_FDA_STAGE_CATALOG": 7,
     "CAP_OUT_OF_BAND": 8971,
-    "CAP_MISSING": 78,
+    "CAP_MISSING": 75,
     "CAP_UNVERIFIED_OR_STALE": 64,
-    "SECONDARY_CAP_TRIALS_SCREENED": 15,
-    "SECONDARY_CAP_TICKERS_UNRESOLVED": 28,
+    "SECONDARY_CAP_TRIALS_SCREENED": 18,
+    "SECONDARY_CAP_TICKERS_UNRESOLVED": 27,
     "EXISTING_P3_OUTSIDE_CURRENT_CAP_SCREEN": 6,
-    "REGISTRY_QUERIED": 2535,
+    "REGISTRY_QUERIED": 2538,
     "REGISTRY_BATCHES": 43
   },
   "notes": [
