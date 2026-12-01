@@ -1,22 +1,33 @@
 {
-  "started_at": "2026-11-29T11:36:17.765104+00:00",
+  "started_at": "2026-12-01T20:31:55.805897+00:00",
   "status": "COMPLETE WITH WARNINGS",
   "registry_companies": 717,
-  "scope": "Industry Phase 2/3 records updated since 2024-11-29",
+  "scope": "Industry Phase 2/3 records updated since 2024-12-01",
   "source_max_age_days": 180,
-  "studies_scanned": 15516,
-  "matched_trials": 3733,
+  "studies_scanned": 15515,
+  "matched_trials": 3734,
   "pages_scanned": 16,
   "complete": true,
   "errors": [],
-  "new_master_programs": [],
-  "finished_at": "2026-11-29T11:39:13.104485+00:00",
-  "stored_trials": 7466,
-  "phase2_programs": 986,
-  "master_programs": 134,
-  "review_trials": 3128,
+  "new_master_programs": [
+    {
+      "ticker": "GLSI",
+      "drug": "GLSI-100",
+      "nct_id": "NCT05232916"
+    },
+    {
+      "ticker": "SLGL",
+      "drug": "Patidegib Topical Gel",
+      "nct_id": "NCT06050122"
+    }
+  ],
+  "finished_at": "2026-12-01T20:34:49.130556+00:00",
+  "stored_trials": 7469,
+  "phase2_programs": 1013,
+  "master_programs": 137,
+  "review_trials": 3126,
   "market_cap_verified_tickers": 414,
   "market_cap_listing_excluded_tickers": 1,
-  "market_cap_source_unavailable": 6,
-  "market_cap_recent_cache_retained": 0
+  "market_cap_source_unavailable": 7,
+  "market_cap_recent_cache_retained": 1
 }
