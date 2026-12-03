@@ -1,24 +1,15 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-01T20:35:12.429492+00:00",
+  "started_at": "2026-12-03T01:46:49.672733+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4086,
+  "studies_checked": 4062,
   "matched_posted_results": 103,
-  "new_records": 1,
-  "new_record_details": [
-    {
-      "ticker": "PFE",
-      "drug": "HZ/su VACCINE | RESPIRATORY SYNCYTIAL VIRUS PREFUSION F SUBUNIT VACCINE",
-      "nct_id": "NCT06890416",
-      "results_posted_at": "2026-12-01",
-      "source_url": "https://clinicaltrials.gov/study/NCT06890416",
-      "verification_status": "DRUG_IDENTITY_REVIEW"
-    }
-  ],
+  "new_records": 0,
+  "new_record_details": [],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-01T20:35:18.077117+00:00",
+  "finished_at": "2026-12-03T01:46:55.172234+00:00",
   "stored_results": 2512,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
