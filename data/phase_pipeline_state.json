@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-03T01:43:19.361048+00:00",
+  "started_at": "2026-12-03T04:07:49.754128+00:00",
   "status": "COMPLETE WITH WARNINGS",
   "registry_companies": 717,
   "scope": "Industry Phase 2/3 records updated since 2024-12-03",
@@ -10,7 +10,7 @@
   "complete": true,
   "errors": [],
   "new_master_programs": [],
-  "finished_at": "2026-12-03T01:46:25.699560+00:00",
+  "finished_at": "2026-12-03T04:10:45.697825+00:00",
   "stored_trials": 7470,
   "phase2_programs": 1018,
   "master_programs": 134,
