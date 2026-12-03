@@ -1,7 +1,7 @@
 {
   "clinical": {
     "overnight_report_published": true,
-    "published_at_utc": "2026-11-29T11:40:34.451931+00:00",
+    "published_at_utc": "2026-12-03T04:11:59.879871+00:00",
     "runs": {
       "2": {
         "changed_trials": 0,
@@ -19,7 +19,7 @@
         "new_records": 0
       }
     },
-    "source_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46257640051",
+    "source_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47032766635",
     "status": "PARTIAL"
   },
   "gem": {
@@ -34,29 +34,29 @@
     "strict_entry_gate_shortlist_count": null,
     "verified_phase3_tracking": null
   },
-  "generated_at_pacific": "2026-11-29T13:38:03.036406-08:00",
-  "generated_at_utc": "2026-11-29T21:38:03.036406+00:00",
+  "generated_at_pacific": "2026-12-03T08:24:00.603964-08:00",
+  "generated_at_utc": "2026-12-03T16:24:00.603964+00:00",
   "notice": "Read-only snapshot. SEC-verified individual closings do not prove two independent post-Phase-3 financings. A pending/stale component must not be represented as newly verified.",
-  "overnight_scan_window_started_pacific": "2026-11-28T20:00:00-08:00",
+  "overnight_scan_window_started_pacific": "2026-12-02T20:00:00-08:00",
   "publication_delayed_after_6am": true,
   "readiness": "OVERNIGHT_REPORTS_PUBLISHED_WITH_EVIDENCE_GAPS",
   "report_type": "PDUFA_6AM_PACIFIC_MORNING_RESULTS",
   "scheduled_display_time_pacific": "06:00",
   "schema_version": 1,
-  "snapshot_date_pacific": "2026-11-29",
+  "snapshot_date_pacific": "2026-12-03",
   "sources": {
     "new_claims": 0,
     "newly_resolved_claims": 0,
     "overnight_report_published": true,
     "public_ir_sec_leads_checked": 15,
     "public_ir_sec_recheck_status": "COMPLETE_RESEARCH_ONLY",
-    "published_at_utc": "2026-11-29T11:53:52.066582+00:00",
-    "required_findings_cleared": 941,
+    "published_at_utc": "2026-12-03T04:25:13.186400+00:00",
+    "required_findings_cleared": 933,
     "required_findings_due": 986,
-    "required_findings_unresolved": 45,
-    "required_source_coverage_percent": 95.4,
+    "required_findings_unresolved": 53,
+    "required_source_coverage_percent": 94.6,
     "sec_transactions_verified": 8,
-    "source_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46257640051",
+    "source_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47032766635",
     "status": "PARTIAL"
   },
   "trade_entry_eligible_from_morning_snapshot": false
