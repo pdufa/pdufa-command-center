@@ -67,8 +67,8 @@
       "title": "CRL resubmissions and withdrawal"
     }
   ],
-  "checkedAt": "2026-11-04T19:19:46.330835+00:00",
-  "eventCount": 1,
+  "checkedAt": "2026-12-04T04:15:51.189705+00:00",
+  "eventCount": 2,
   "events": [
     {
       "category": "supplement-approval",
@@ -82,6 +82,21 @@
       "sourceApplication": "NDA219083",
       "sourceDataset": "https://open.fda.gov/apis/drug/drugsfda/",
       "submissionNumber": "1",
+      "submissionStatus": "AP",
+      "submissionType": "SUPPL"
+    },
+    {
+      "category": "supplement-approval",
+      "chartLabel": "FDA S-002 AP",
+      "date": "2026-11-13",
+      "detail": "FDA Drugs@FDA submission status AP. Exact supplement-to-MAPLE-HCM identity has not been independently verified; this marker represents the parent NDA submission only. Status date is not the source publication date.",
+      "id": "verified-openfda-nda219083-suppl-2",
+      "label": "FDA supplement approval (NDA 219083, S-002)",
+      "planned": false,
+      "source": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219083",
+      "sourceApplication": "NDA219083",
+      "sourceDataset": "https://open.fda.gov/apis/drug/drugsfda/",
+      "submissionNumber": "2",
       "submissionStatus": "AP",
       "submissionType": "SUPPL"
     }
