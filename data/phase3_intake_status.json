@@ -1,16 +1,25 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-04T05:12:17.115901+00:00",
+  "started_at": "2026-12-05T11:38:11.602754+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4079,
-  "matched_posted_results": 105,
-  "new_records": 0,
-  "new_record_details": [],
+  "studies_checked": 4129,
+  "matched_posted_results": 107,
+  "new_records": 1,
+  "new_record_details": [
+    {
+      "ticker": "INCY",
+      "drug": "Placebo | Povorcitinib",
+      "nct_id": "NCT05620823",
+      "results_posted_at": "2026-12-04",
+      "source_url": "https://clinicaltrials.gov/study/NCT05620823",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    }
+  ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-04T05:12:22.155711+00:00",
-  "stored_results": 2512,
+  "finished_at": "2026-12-05T11:38:22.082297+00:00",
+  "stored_results": 2513,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
