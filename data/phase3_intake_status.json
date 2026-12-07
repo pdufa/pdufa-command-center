@@ -1,16 +1,25 @@
 {
-  "mode": "daily",
-  "started_at": "2026-12-06T11:33:22.518977+00:00",
+  "mode": "backfill",
+  "started_at": "2026-12-07T12:51:10.383923+00:00",
   "registry_companies": 717,
-  "pages": 5,
-  "studies_checked": 4129,
-  "matched_posted_results": 107,
-  "new_records": 0,
-  "new_record_details": [],
+  "pages": 51,
+  "studies_checked": 50344,
+  "matched_posted_results": 2506,
+  "new_records": 1,
+  "new_record_details": [
+    {
+      "ticker": "SNY",
+      "drug": "avapritinib | regorafenib",
+      "nct_id": "NCT03465722",
+      "results_posted_at": "2021-05-14",
+      "source_url": "https://clinicaltrials.gov/study/NCT03465722",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    }
+  ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-06T11:33:34.111130+00:00",
-  "stored_results": 2513,
+  "finished_at": "2026-12-07T12:53:09.411142+00:00",
+  "stored_results": 2514,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
