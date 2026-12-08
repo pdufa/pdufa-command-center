@@ -2,8 +2,17 @@
   "applicationCrosswalkAsOf": "2026-11-07",
   "applicationCrosswalkState": "PARTIAL",
   "kind": "FOCUS_NIGHTLY_PRIMARY_SOURCE_MONITOR_NOT_FDA_PREDICTIONS",
-  "pacificDate": "2026-12-07",
-  "reassessmentQueue": [],
+  "pacificDate": "2026-12-08",
+  "reassessmentQueue": [
+    {
+      "action": "INDEPENDENT_PHASE_FIRST_SCIENCE_AND_FDA_REGULATORY_REVIEW",
+      "cycleId": "zbio-obexelimab",
+      "ncts": [
+        "NCT05662241"
+      ],
+      "reason": "NEW_OR_CHANGED_REGISTRY_EVIDENCE"
+    }
+  ],
   "researchPolicy": {
     "FDAOutcomeDetermined": false,
     "independentMedicalReviewComplete": false,
@@ -13,17 +22,17 @@
     "trialMembershipOrSheetWrites": false,
     "unchangedEvidenceNotNewValidation": true
   },
-  "rosterSnapshotAsOf": "2026-12-05",
-  "runAtUTC": "2026-12-07T19:05:26.441060+00:00",
+  "rosterSnapshotAsOf": "2026-12-08",
+  "runAtUTC": "2026-12-08T18:09:50.705339+00:00",
   "schemaVersion": 1,
   "sourceAuthority": "ClinicalTrials.gov API v2; exact-NCT public records",
   "sourceRecoveryQueue": [],
   "summary": {
     "applicationCycles": 23,
     "focusTrials": 32,
-    "newOrChangedEvidenceTrials": 0,
+    "newOrChangedEvidenceTrials": 1,
     "predictionProbabilitiesUpdated": 0,
-    "reassessmentQueueCycles": 0,
+    "reassessmentQueueCycles": 1,
     "scientificAssessmentsRevalidated": 0,
     "sourceRetrieved": 32,
     "sourceUnavailable": 0,
@@ -454,7 +463,7 @@
       ],
       "calibratedProbability": null,
       "company": "Zenas BioPharma, Inc.",
-      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
+      "delta": "REGISTRY_EVIDENCE_CHANGED",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://zenasbio.gcs-web.com/news-releases/news-release-details/zenas-biopharma-reports-third-quarter-2026-financial-results-and",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
@@ -462,14 +471,14 @@
       "phase": [
         "PHASE3"
       ],
-      "postedRegistryResults": false,
-      "primaryCompletion": "2025-11-13",
+      "postedRegistryResults": true,
+      "primaryCompletion": "2025-11-14",
       "registeredPrimaryOutcomeCount": 1,
-      "registeredSeriousAdverseEventModule": false,
+      "registeredSeriousAdverseEventModule": true,
       "registryStatus": "ACTIVE_NOT_RECRUITING",
       "registryUpdated": null,
       "scientificSignoff": false,
-      "sourceHash": "ab4b6acf4e3f60c5e2fc08eca7aed80f41a15cb68cf7f13d8f2cd4705d735b97",
+      "sourceHash": "7f465fd883bcaeb0111e0fc63650de6e6c2c007e00c8c8fcd3b039a23515f4c7",
       "sourceStatus": "OFFICIAL_REGISTRY_RETRIEVED",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05662241",
       "ticker": "ZBIO"
