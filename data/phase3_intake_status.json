@@ -1,25 +1,25 @@
 {
-  "mode": "backfill",
-  "started_at": "2026-12-07T12:51:10.383923+00:00",
+  "mode": "daily",
+  "started_at": "2026-12-08T14:04:53.206211+00:00",
   "registry_companies": 717,
-  "pages": 51,
-  "studies_checked": 50344,
-  "matched_posted_results": 2506,
+  "pages": 5,
+  "studies_checked": 4156,
+  "matched_posted_results": 109,
   "new_records": 1,
   "new_record_details": [
     {
       "ticker": "SNY",
-      "drug": "avapritinib | regorafenib",
-      "nct_id": "NCT03465722",
-      "results_posted_at": "2021-05-14",
-      "source_url": "https://clinicaltrials.gov/study/NCT03465722",
+      "drug": "Venglustat | imiglucerase",
+      "nct_id": "NCT05222906",
+      "results_posted_at": "2026-12-08",
+      "source_url": "https://clinicaltrials.gov/study/NCT05222906",
       "verification_status": "DRUG_IDENTITY_REVIEW"
     }
   ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-07T12:53:09.411142+00:00",
-  "stored_results": 2514,
+  "finished_at": "2026-12-08T14:05:02.475677+00:00",
+  "stored_results": 2515,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
