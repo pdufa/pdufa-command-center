@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-07T12:53:44.360412+00:00",
-  "latest_run_id": 47822753924,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47822753924",
-  "latest_run_started_at_utc": "2026-12-07T12:42:00Z",
+  "updated_at_utc": "2026-12-08T14:05:40.326958+00:00",
+  "latest_run_id": 48075736754,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48075736754",
+  "latest_run_started_at_utc": "2026-12-08T13:57:01Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
   "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-12-07T12:53:44.360427+00:00",
+    "checked_at_utc": "2026-12-08T14:05:40.326975+00:00",
     "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
@@ -19,76 +19,76 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 47822753924,
+      "run_id": 48075736754,
       "new_records": null,
-      "changed_trials_this_execution": 0,
+      "changed_trials_this_execution": 128,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11745,
-        "tracked_trials_total": 11745,
+        "tracked_trials_checked": 11748,
+        "tracked_trials_total": 11748,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-07T12:47:02.586465+00:00",
+      "collected_at_utc": "2026-12-08T14:01:29.242581+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47822753924"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48075736754"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 47822753924,
+      "run_id": 48075736754,
       "new_records": null,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 38077,
-        "matched_trials": 7374,
+        "studies_checked": 15508,
+        "matched_trials": 3741,
         "registry_companies": 717,
-        "market_cap_source_unavailable": 7
+        "market_cap_source_unavailable": 8
       },
       "collector_status": "COMPLETE WITH WARNINGS",
-      "collected_at_utc": "2026-12-07T12:50:44.067300+00:00",
+      "collected_at_utc": "2026-12-08T14:04:30.328621+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47822753924"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48075736754"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 47822753924,
+      "run_id": 48075736754,
       "new_records": 1,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 50344,
-        "matched_posted_results": 2506,
+        "studies_checked": 4156,
+        "matched_posted_results": 109,
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-07T12:53:09.508028+00:00",
+      "collected_at_utc": "2026-12-08T14:05:02.520332+00:00",
       "new_record_details": [
         {
           "ticker": "SNY",
-          "drug": "avapritinib | regorafenib",
-          "nct_id": "NCT03465722",
-          "results_posted_at": "2021-05-14",
-          "source_url": "https://clinicaltrials.gov/study/NCT03465722",
+          "drug": "Venglustat | imiglucerase",
+          "nct_id": "NCT05222906",
+          "results_posted_at": "2026-12-08",
+          "source_url": "https://clinicaltrials.gov/study/NCT05222906",
           "verification_status": "DRUG_IDENTITY_REVIEW"
         }
       ],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47822753924"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48075736754"
     }
   ],
   "metrics": {
@@ -105,6 +105,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 48075736754,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48075736754",
+      "started_at_utc": "2026-12-08T13:57:01Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 47822753924,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/47822753924",
@@ -389,16 +399,6 @@
       "run_id": 42754666515,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/42754666515",
       "started_at_utc": "2026-11-10T04:15:16Z",
-      "run_conclusion": null,
-      "status": "PARTIAL",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 0
-    },
-    {
-      "run_id": 42560770202,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/42560770202",
-      "started_at_utc": "2026-11-09T04:15:13Z",
       "run_conclusion": null,
       "status": "PARTIAL",
       "new_records": null,
