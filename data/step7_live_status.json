@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-08T14:22:06+00:00",
+  "generated_at_utc": "2026-12-09T16:21:23+00:00",
   "source_checks": [
     {
       "Source": "Clinical trial pipeline",
       "Collector status": "COMPLETE WITH WARNINGS",
       "Freshness": "RECENT",
       "Health": "RECENT WITH WARNINGS",
-      "Last checked UTC": "2026-12-08T14:04:30.128365+00:00",
-      "Details": "7485 exact ticker+NCT records; scope is not exhaustive",
+      "Last checked UTC": "2026-12-09T16:05:38.772947+00:00",
+      "Details": "7486 exact ticker+NCT records; scope is not exhaustive",
       "Blocked records": 0
     },
     {
@@ -15,7 +15,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-08T14:05:02.475677+00:00",
+      "Last checked UTC": "2026-12-09T16:06:12.222232+00:00",
       "Details": "2515 saved result observations; registry postings and issuer releases are separate; outcomes require clinical review",
       "Blocked records": 0
     },
@@ -51,7 +51,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-08T14:04:26.992199+00:00",
+      "Last checked UTC": "2026-12-09T16:05:35.343825+00:00",
       "Details": "414 provider-labeled quotes; price/volume not included",
       "Blocked records": 0
     },
@@ -69,15 +69,15 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-08T14:21:38.066126+00:00",
+      "Last checked UTC": "2026-12-09T16:20:54.048844+00:00",
       "Details": "34/34 recent session quotes; not a stability certification",
       "Blocked records": 0
     }
   ],
-  "trial_rows": 7485,
+  "trial_rows": 7486,
   "financing_events": 38,
-  "review_priority_rows": 7485,
-  "review_priority_ranked": 1870,
+  "review_priority_rows": 7486,
+  "review_priority_ranked": 1871,
   "review_priority_excluded": 5615,
   "review_priority_rubric": "REVIEW-PRIORITY-V1",
   "market_eod_rows": 34,
