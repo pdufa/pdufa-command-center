@@ -1,67 +1,17 @@
 {
   "combined_verification_ledger": "combined_verification.csv",
-  "combined_verification_ledger_sha256": "275a9fe22450a959118e4b39af6b29a95098009ef7636adab3761a2b1bbdee15",
+  "combined_verification_ledger_sha256": "6f59ecbddab18514ae58062021f40d70245c30591613e0b6c9ed37963f15f447",
   "comparison": {
     "available": true,
-    "net_reduction": 6,
-    "new_count": 1,
-    "new_examples": [
-      {
-        "category": "SEC",
-        "claim": "FILINGS_INVENTORY",
-        "event_key": "REGISTRY:BKHA",
-        "ticker": "BKHA"
-      }
-    ],
-    "previous_remaining": 55,
-    "previous_run_id": "48075736754",
-    "resolved_count": 7,
-    "resolved_examples": [
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "ANAB|IMSIDOLIMAB_GPP_20261212",
-        "ticker": "ANAB"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "CGEM|ZIPALERTINIB_NSCLC_20270227",
-        "ticker": "CGEM"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "COGT|BEZUCLASTINIB_ADVSM_20270629",
-        "ticker": "COGT"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "EXEL|ZANZALINTINIB_CRC",
-        "ticker": "EXEL"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "PRAX|ULIXACALTAMIDE_ET_20270129",
-        "ticker": "PRAX"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "SRPT|CASIMERSEN_DMD45_20270228",
-        "ticker": "SRPT"
-      },
-      {
-        "category": "FDA",
-        "claim": "PDUFA_TARGET",
-        "event_key": "SRPT|GOLODIRSEN_DMD53_20270228",
-        "ticker": "SRPT"
-      }
-    ],
-    "status_changed_count": 4,
-    "still_unresolved_count": 48
+    "net_reduction": 0,
+    "new_count": 0,
+    "new_examples": [],
+    "previous_remaining": 49,
+    "previous_run_id": "48342949612",
+    "resolved_count": 0,
+    "resolved_examples": [],
+    "status_changed_count": 0,
+    "still_unresolved_count": 49
   },
   "execution_status": "COMPLETE",
   "findings_conflicted": 10,
@@ -71,8 +21,8 @@
   "findings_unresolved": 30,
   "findings_verified": 967,
   "full_coverage_verified": false,
-  "latest_run_id": "48342949612",
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48342949612",
+  "latest_run_id": "48607679571",
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48607679571",
   "manifest_rejections": {},
   "missing_required_source_families": [
     "FDA",
@@ -87,7 +37,7 @@
     "leads_checked": 15,
     "results": [
       {
-        "checked_at_utc": "2026-12-09T16:12:55.627430+00:00",
+        "checked_at_utc": "2026-12-10T18:00:04.685531+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-Announces-Closing-of-Public-Offering-of-Common-Stock-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares-for-Gross-Proceeds-of-805-Million/default.aspx",
         "event_key": "CYTK|MYQORZO_HCM_20261114",
@@ -95,13 +45,13 @@
         "ir_close_date": "2026-05-08",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "68165a3767094324d8245a6e917983954cc5a6d2b91c079c7bf95949953dedce",
+        "sec_sha256": "dc32524302457878c1eaec249888479fb8c2fc54299dc23cf7f7aac8aabebd06",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526338217/cytk-20260630.htm",
         "ticker": "CYTK",
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:12:58.646747+00:00",
+        "checked_at_utc": "2026-12-10T18:00:09.256179+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://smmttx.com/news/press-releases/news-details/2026/AstraZeneca-Completes-2-Billion-Equity-Investment-in-Summit-Therapeutics/default.aspx",
         "event_key": "SMMT|IVONESCIMAB_20261114",
@@ -115,7 +65,7 @@
         "transaction_type": "PREFERRED_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:03.625707+00:00",
+        "checked_at_utc": "2026-12-10T18:00:17.026937+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://ir.mineralystx.com/news-events/press-releases/detail/64/mineralys-therapeutics-announces-closing-of-underwriters",
         "event_key": "MLYS|LORUNDROSTAT_20261222",
@@ -129,7 +79,7 @@
         "transaction_type": "UNDERWRITER_OPTION"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:05.362162+00:00",
+        "checked_at_utc": "2026-12-10T18:00:19.086495+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://ir.mineralystx.com/news-events/press-releases/detail/79/mineralys-therapeutics-announces-closing-of-upsized-287-5",
         "event_key": "MLYS|LORUNDROSTAT_20261222",
@@ -143,7 +93,7 @@
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:12.775990+00:00",
+        "checked_at_utc": "2026-12-10T18:00:28.104609+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.dyne-tx.com/news-releases/news-release-details/dyne-therapeutics-announces-closing-public-offering-common-1/",
         "event_key": "DYN|ZROSTUDIRSEN_DMD_20270121",
@@ -157,7 +107,7 @@
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:18.149677+00:00",
+        "checked_at_utc": "2026-12-10T18:00:35.055795+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.dyne-tx.com/news-and-events/press-releases",
         "event_key": "DYN|ZROSTUDIRSEN_DMD_20270121",
@@ -171,7 +121,7 @@
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:20.194433+00:00",
+        "checked_at_utc": "2026-12-10T18:00:38.548016+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-closing-upsized-public-offering-2",
         "event_key": "COGT|BEZUCLASTINIB_GIST_20261130",
@@ -179,13 +129,13 @@
         "ir_close_date": "2025-07-10",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "127c8a5b4c7f2ad5789abef2e63817cacc96cc1e03e2a3706b50bfbe6b3dbc09",
+        "sec_sha256": "186444f4238360f137edccc1f3f8aab216c84019e1e4a55c06ac21be711594d2",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1622229/000095017025102440/cogt-20250630.htm",
         "ticker": "COGT",
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:20.921543+00:00",
+        "checked_at_utc": "2026-12-10T18:00:39.768641+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.cogentbio.com/static-files/f5383f24-2ab8-47f6-8939-18797498735f",
         "event_key": "COGT|BEZUCLASTINIB_GIST_20261130",
@@ -193,13 +143,13 @@
         "ir_close_date": "2025-11-18",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "8d7cdc62c1eae812c7eb4aa2ef2c9a31a699ecc075fd9d33c24cda2ea4c27487",
+        "sec_sha256": "4119171d42edf8721859ce12eff261a99f91ee19d97a60a5d733c518439e9961",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525286158/d888858d8k.htm",
         "ticker": "COGT",
         "transaction_type": "CONVERTIBLE_NOTES"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:20.951545+00:00",
+        "checked_at_utc": "2026-12-10T18:00:39.798110+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-closing-upsized-public-offering-2",
         "event_key": "COGT|BEZUCLASTINIB_ADVSM_20270629",
@@ -207,13 +157,13 @@
         "ir_close_date": "2025-07-10",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "127c8a5b4c7f2ad5789abef2e63817cacc96cc1e03e2a3706b50bfbe6b3dbc09",
+        "sec_sha256": "186444f4238360f137edccc1f3f8aab216c84019e1e4a55c06ac21be711594d2",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1622229/000095017025102440/cogt-20250630.htm",
         "ticker": "COGT",
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:20.957079+00:00",
+        "checked_at_utc": "2026-12-10T18:00:39.803541+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.cogentbio.com/static-files/f5383f24-2ab8-47f6-8939-18797498735f",
         "event_key": "COGT|BEZUCLASTINIB_ADVSM_20270629",
@@ -221,13 +171,13 @@
         "ir_close_date": "2025-11-18",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "8d7cdc62c1eae812c7eb4aa2ef2c9a31a699ecc075fd9d33c24cda2ea4c27487",
+        "sec_sha256": "4119171d42edf8721859ce12eff261a99f91ee19d97a60a5d733c518439e9961",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312525286158/d888858d8k.htm",
         "ticker": "COGT",
         "transaction_type": "CONVERTIBLE_NOTES"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:25.687094+00:00",
+        "checked_at_utc": "2026-12-10T18:00:47.625138+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://ir.apnimed.com/news-releases/news-release-details/apnimed-announces-closing-upsized-initial-public-offering",
         "event_key": "APMD|OXNIMBI_OSA_20270228",
@@ -241,7 +191,7 @@
         "transaction_type": "IPO"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:26.414713+00:00",
+        "checked_at_utc": "2026-12-10T18:00:48.474090+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://ir.pharvaris.com/news-releases/news-release-details/pharvaris-announces-closing-1323-million-underwritten-offering",
         "event_key": "PHVS|DEUCRICTIBANT_HAE_20270423",
@@ -249,13 +199,13 @@
         "ir_close_date": "2026-05-11",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "8694313428aadf90de58b52a96ab72dbd4952afc8104df9690fb92c07d6b07c7",
+        "sec_sha256": "f48264659d5b72576b4d51951fa967986f573e4cfe64df939c791ff81cf9b13c",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1830487/000119312526216957/d134419d6k.htm",
         "ticker": "PHVS",
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:31.122891+00:00",
+        "checked_at_utc": "2026-12-10T18:00:56.726131+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.arcutis.com/news-releases/news-release-details/arcutis-announces-closing-public-offering-common-stock-and-full",
         "event_key": "ARQT|ZORYVE_AD_20270223",
@@ -269,7 +219,7 @@
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:32.631715+00:00",
+        "checked_at_utc": "2026-12-10T18:00:58.581960+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://investors.immunome.com/immunome-announces-closing-of-upsized-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/",
         "event_key": "IMNM|VAREGACESTAT_DESMOID_20270428",
@@ -277,13 +227,13 @@
         "ir_close_date": "2025-01-31",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "69b68a8edefc2fdb6e0ec6fa46ef0c5415655a8efad61d9a6303a7454e052e93",
+        "sec_sha256": "27b4391b5202c60c16f95502e3be52941724b0f581e450e3ee093aecda21d8cb",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1472012/000155837025003302/tmb-20241231x10k.htm",
         "ticker": "IMNM",
         "transaction_type": "PUBLIC_EQUITY"
       },
       {
-        "checked_at_utc": "2026-12-09T16:13:33.055483+00:00",
+        "checked_at_utc": "2026-12-10T18:00:59.232663+00:00",
         "company_ir_status": "CONFIRMED_PUBLIC_SOURCE_LEAD",
         "company_ir_url": "https://www.biomarin.com/news/press-releases/biomarin-announces-closing-of-private-offering-of-senior-notes/",
         "event_key": "BMRN|VOXZOGO_ACHONDROPLASIA_20270228",
@@ -291,7 +241,7 @@
         "ir_close_date": "2026-02-12",
         "reason": "SEC independently confirms this specific dated transaction ONLY; separate post-Phase-3 first/second financing sequence NOT verified",
         "sec_recheck_status": "SEC_TRANSACTION_VERIFIED",
-        "sec_sha256": "f8328e94fd8253caf7aaa2f064ceac5bb8879f5b688374fbf994884667956ab7",
+        "sec_sha256": "7064b360802b8fb4b4ee63b6fd476985056b888a9bb774d62bb52814df3de4e1",
         "sec_url": "https://www.sec.gov/Archives/edgar/data/1048477/000119312526048736/d63881d8k.htm",
         "ticker": "BMRN",
         "transaction_type": "DEBT_NOT_PROGRAM_EQUITY"
@@ -305,7 +255,7 @@
   "required_issue_examples": [
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:07:48.651734+00:00",
+      "checked_at": "2026-12-10T17:53:11.771625+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "IONS|BEPIROVIRSEN_CHB_20261026",
@@ -322,7 +272,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:07:56.281599+00:00",
+      "checked_at": "2026-12-10T17:53:20.494949+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "AGIO|MITAPIVAT_SCD_20261101",
@@ -339,7 +289,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:07:56.990197+00:00",
+      "checked_at": "2026-12-10T17:53:21.169516+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "CYTK|MYQORZO_HCM_20261114",
@@ -348,7 +298,7 @@
       "monitor_index_sha256": "",
       "observed": "2026-11-14",
       "reason": "Original target date confirmed, but target has passed and the final outcome remains unresolved",
-      "source_sha256": "b81b86e6f67c5fcd42d13b5d02d183fd6618c01dfdcae2b40b2086f9457d1fb4",
+      "source_sha256": "94a68bc714c0177938acfcab06919b80798c8bc50f123f97e25007fe616f4901",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526206360/cytk-ex99_1.htm",
       "ticker": "CYTK",
       "verification_required": "YES",
@@ -356,7 +306,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:02.263564+00:00",
+      "checked_at": "2026-12-10T17:53:25.473302+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "SMMT|IVONESCIMAB_20261114",
@@ -365,7 +315,7 @@
       "monitor_index_sha256": "",
       "observed": "2026-11-14",
       "reason": "Original target date confirmed, but target has passed and the final outcome remains unresolved",
-      "source_sha256": "6d49cd622e2cbda1d95ae48adbef8845c1c6a6509c509a4b15d319de72bfd46e",
+      "source_sha256": "ee73043e6186e72f87078ed388141b3472ed5d86d6976c9b345aa58fcc01f630",
       "source_url": "https://smmttx.com/news/press-releases/news-details/2026/Summit-Therapeutics-Announces-U-S--FDA-Acceptance-of-Biologics-License-Application-BLA-Seeking-Approval-for-Ivonescimab-in-Combination-with-Chemotherapy-in-Treatment-of-Patients-with-EGFRm-NSCLC-Post-TKI-Therapy/default.aspx",
       "ticker": "SMMT",
       "verification_required": "YES",
@@ -373,7 +323,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:03.373203+00:00",
+      "checked_at": "2026-12-10T17:53:26.657418+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "CAPR|DERAMIOCEL_DMD_20261122",
@@ -390,7 +340,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:04.188316+00:00",
+      "checked_at": "2026-12-10T17:53:27.827398+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "BBIO|BBP418_LGMD2IR9_20261127",
@@ -399,7 +349,7 @@
       "monitor_index_sha256": "",
       "observed": "2026-11-27",
       "reason": "Original target date confirmed, but target has passed and the final outcome remains unresolved",
-      "source_sha256": "ef3400b2546642e54e02fb9924119ce5aa84dd8af285851f720553e6544e0ec9",
+      "source_sha256": "e577a5b8c6c0de487c5123aeb708653b426837f90ded72988d42b39b6f3d1e88",
       "source_url": "https://investor.bridgebio.com/news/news-details/2026/BridgeBio-Announces-FDA-Acceptance-and-Priority-Review-of-NDA-for-BBP-418-for-LGMD2IR9/default.aspx",
       "ticker": "BBIO",
       "verification_required": "YES",
@@ -407,7 +357,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:05.190118+00:00",
+      "checked_at": "2026-12-10T17:53:28.821776+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "VRTX|POVETACICEPT_IGAN_20261130",
@@ -416,7 +366,7 @@
       "monitor_index_sha256": "",
       "observed": "2026-11-30",
       "reason": "Original target date confirmed, but target has passed and the final outcome remains unresolved",
-      "source_sha256": "08c0f01579e0da174bbe2269db43eb8b7a10e92b15ed604286eb858f3ba2242e",
+      "source_sha256": "3e369eff2f23ae5eabc2857dd210226b25f7d55c21ac5ed23601132e3e8c6e30",
       "source_url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-us-fda-acceptance-biologics-license-application",
       "ticker": "VRTX",
       "verification_required": "YES",
@@ -424,7 +374,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:09.279409+00:00",
+      "checked_at": "2026-12-10T17:53:33.335463+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "ZLAB|POVETACICEPT_IGAN_20261130",
@@ -433,7 +383,7 @@
       "monitor_index_sha256": "",
       "observed": "2026-11-30",
       "reason": "Original target date confirmed, but target has passed and the final outcome remains unresolved",
-      "source_sha256": "b9cdf13a404e0fdde0f0b006e8d83d204ce23a45530f368406b1de4d2258559d",
+      "source_sha256": "c5ba39fc39635c9c8304b3284383ed6c0779536871aa10e034cb2c67ac44f83f",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1704292/000162828026053791/zlab-202686x8kex991.htm",
       "ticker": "ZLAB",
       "verification_required": "YES",
@@ -441,7 +391,7 @@
     },
     {
       "category": "FDA",
-      "checked_at": "2026-12-09T16:08:41.483730+00:00",
+      "checked_at": "2026-12-10T17:54:05.064171+00:00",
       "claim": "PDUFA_TARGET",
       "claim_input_sha256": "",
       "event_key": "COGT|BEZUCLASTINIB_GIST_20261130",
@@ -458,7 +408,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:10:12.579594+00:00",
+      "checked_at": "2026-12-10T17:56:17.046430+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:ADIL",
@@ -475,7 +425,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:10:34.128610+00:00",
+      "checked_at": "2026-12-10T17:56:45.145813+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:BKHA",
@@ -484,7 +434,7 @@
       "monitor_index_sha256": "",
       "observed": "",
       "reason": "SEC response does not identify the requested ticker",
-      "source_sha256": "f10660b9b4decb59e1fc3c2aac848ed305c026aabfab885edb14065e300dc9cc",
+      "source_sha256": "ea31a9903a672b5d1cca1b8ce4a83c533e266d81d6265b3ba3f434a61159a1aa",
       "source_url": "https://data.sec.gov/submissions/CIK0002000775.json",
       "ticker": "BKHA",
       "verification_required": "YES",
@@ -492,7 +442,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:11:15.211863+00:00",
+      "checked_at": "2026-12-10T17:57:43.215890+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:IBO",
@@ -509,7 +459,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:11:21.581266+00:00",
+      "checked_at": "2026-12-10T17:57:52.353711+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:INDV",
@@ -526,7 +476,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:11:22.101037+00:00",
+      "checked_at": "2026-12-10T17:57:53.020612+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:INM",
@@ -543,7 +493,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:11:29.406733+00:00",
+      "checked_at": "2026-12-10T17:58:04.465658+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:KPTI",
@@ -560,7 +510,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:12.864033+00:00",
+      "checked_at": "2026-12-10T17:59:03.926641+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:QNCX",
@@ -577,7 +527,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:19.065385+00:00",
+      "checked_at": "2026-12-10T17:59:12.451918+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:RLYB",
@@ -594,7 +544,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:30.627158+00:00",
+      "checked_at": "2026-12-10T17:59:29.865466+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:SUPN",
@@ -611,7 +561,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:32.663201+00:00",
+      "checked_at": "2026-12-10T17:59:32.921384+00:00",
       "claim": "FILINGS_INVENTORY",
       "claim_input_sha256": "",
       "event_key": "REGISTRY:TBPH",
@@ -628,7 +578,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:51.778477+00:00",
+      "checked_at": "2026-12-10T17:59:59.686433+00:00",
       "claim": "FINANCING_CLOSURE",
       "claim_input_sha256": "",
       "event_key": "AGIO|MITAPIVAT_SCD_20261101",
@@ -645,7 +595,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:52.131805+00:00",
+      "checked_at": "2026-12-10T17:59:59.686510+00:00",
       "claim": "FINANCING_CLOSURE",
       "claim_input_sha256": "",
       "event_key": "CAPR|DERAMIOCEL_DMD_20261122",
@@ -662,7 +612,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:52.323046+00:00",
+      "checked_at": "2026-12-10T17:59:59.686536+00:00",
       "claim": "FINANCING_CLOSURE",
       "claim_input_sha256": "",
       "event_key": "VRTX|POVETACICEPT_IGAN_20261130",
@@ -679,7 +629,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:52.323072+00:00",
+      "checked_at": "2026-12-10T17:59:59.686549+00:00",
       "claim": "FINANCING_CLOSURE",
       "claim_input_sha256": "",
       "event_key": "ZLAB|POVETACICEPT_IGAN_20261130",
@@ -696,7 +646,7 @@
     },
     {
       "category": "SEC",
-      "checked_at": "2026-12-09T16:12:52.323087+00:00",
+      "checked_at": "2026-12-10T17:59:59.686560+00:00",
       "claim": "FINANCING_CLOSURE",
       "claim_input_sha256": "",
       "event_key": "ANAB|IMSIDOLIMAB_GPP_20261212",
@@ -717,8 +667,8 @@
   "scope_coverage_verified": false,
   "sec_filing_watch_rows": 10486,
   "sec_filing_watch_status": "PUBLISHED_INDEX_ONLY",
-  "source_checked_at_utc": "2026-12-09T16:19:33.502176+00:00",
-  "source_commit": "317a75320da2367e4e873bfacd803874a1a70e13",
+  "source_checked_at_utc": "2026-12-10T18:06:51.825538+00:00",
+  "source_commit": "098dd667d52297ac37e0e0df00f20a126cfbd026",
   "source_statuses": {
     "FDA": "PARTIAL",
     "FINANCIAL": "PARTIAL",
@@ -829,7 +779,7 @@
   "supplemental_issue_examples": [
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:34.498109+00:00",
+      "checked_at": "2026-12-10T18:02:58.442838+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "BFRI|AMELUZ_SBCC_20260928",
@@ -846,7 +796,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:34.498139+00:00",
+      "checked_at": "2026-12-10T18:02:58.442868+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "BFRI|AMELUZ_SBCC_20260928",
@@ -863,7 +813,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:36.789939+00:00",
+      "checked_at": "2026-12-10T18:02:59.581206+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "SRRK|APITEGROMAB_20260930",
@@ -880,7 +830,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:36.789947+00:00",
+      "checked_at": "2026-12-10T18:02:59.581216+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "SRRK|APITEGROMAB_20260930",
@@ -897,7 +847,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:39.091874+00:00",
+      "checked_at": "2026-12-10T18:03:02.849516+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "IRD|PHENTOLAMINE_PRESBYOPIA_20261017",
@@ -914,7 +864,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:39.091883+00:00",
+      "checked_at": "2026-12-10T18:03:02.849527+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "IRD|PHENTOLAMINE_PRESBYOPIA_20261017",
@@ -931,7 +881,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:41.302279+00:00",
+      "checked_at": "2026-12-10T18:03:04.003873+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "VTRS|PHENTOLAMINE_PRESBYOPIA_20261017",
@@ -948,7 +898,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:41.302288+00:00",
+      "checked_at": "2026-12-10T18:03:04.003885+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "VTRS|PHENTOLAMINE_PRESBYOPIA_20261017",
@@ -965,7 +915,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:42.733476+00:00",
+      "checked_at": "2026-12-10T18:03:05.161144+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "IONS|BEPIROVIRSEN_CHB_20261026",
@@ -982,7 +932,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:42.733484+00:00",
+      "checked_at": "2026-12-10T18:03:05.161158+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "IONS|BEPIROVIRSEN_CHB_20261026",
@@ -999,7 +949,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:44.110676+00:00",
+      "checked_at": "2026-12-10T18:03:06.284371+00:00",
       "claim": "OPTIONS_IV",
       "claim_input_sha256": "",
       "event_key": "INO|INO3107_RRP_20261030",
@@ -1016,7 +966,7 @@
     },
     {
       "category": "MARKET",
-      "checked_at": "2026-12-09T16:15:44.110684+00:00",
+      "checked_at": "2026-12-10T18:03:06.284382+00:00",
       "claim": "BORROW",
       "claim_input_sha256": "",
       "event_key": "INO|INO3107_RRP_20261030",
@@ -1032,15 +982,8 @@
       "verification_status": "UNAVAILABLE"
     }
   ],
-  "updated_at_utc": "2026-12-09T16:20:17.257155+00:00",
+  "updated_at_utc": "2026-12-10T18:07:31.630784+00:00",
   "verification_history": [
-    {
-      "checked_at_utc": "2026-11-11T04:32:07.783775+00:00",
-      "remaining": 26,
-      "required": 986,
-      "run_id": "42958010350",
-      "status": "PARTIAL"
-    },
     {
       "checked_at_utc": "2026-11-12T04:31:11.563241+00:00",
       "remaining": 27,
@@ -1243,6 +1186,13 @@
       "required": 986,
       "run_id": "48342949612",
       "status": "PARTIAL"
+    },
+    {
+      "checked_at_utc": "2026-12-10T18:06:51.825538+00:00",
+      "remaining": 49,
+      "required": 986,
+      "run_id": "48607679571",
+      "status": "PARTIAL"
     }
   ],
   "verification_issue_examples": [
@@ -1331,7 +1281,7 @@
       "verification_status": "CONFLICT"
     }
   ],
-  "verification_run_id": "48342949612:1:317a75320da2367e4e873bfacd803874a1a70e13",
+  "verification_run_id": "48607679571:1:098dd667d52297ac37e0e0df00f20a126cfbd026",
   "verification_scope_sha256": "fc5c127d77ddd46320ca79359c05abb19d3eca0b6610a1ea897f7895a4dc3913",
   "verification_status_counts": {
     "CONFLICT": 10,
