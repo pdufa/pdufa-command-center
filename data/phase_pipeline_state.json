@@ -1,22 +1,53 @@
 {
-  "started_at": "2026-12-09T16:02:40.115579+00:00",
+  "started_at": "2026-12-10T17:48:29.645249+00:00",
   "status": "COMPLETE WITH WARNINGS",
   "registry_companies": 717,
-  "scope": "Industry Phase 2/3 records updated since 2024-12-09",
+  "scope": "Industry Phase 2/3 records updated since 2024-12-10",
   "source_max_age_days": 180,
   "studies_scanned": 15524,
-  "matched_trials": 3741,
+  "matched_trials": 3745,
   "pages_scanned": 16,
   "complete": true,
   "errors": [],
-  "new_master_programs": [],
-  "finished_at": "2026-12-09T16:05:38.772947+00:00",
-  "stored_trials": 7486,
-  "phase2_programs": 973,
-  "master_programs": 130,
-  "review_trials": 3132,
-  "market_cap_verified_tickers": 414,
+  "new_master_programs": [
+    {
+      "ticker": "VNDA",
+      "drug": "Milsaperidone",
+      "nct_id": "NCT06830044"
+    },
+    {
+      "ticker": "VNDA",
+      "drug": "Ponesimod",
+      "nct_id": "NCT07362017"
+    },
+    {
+      "ticker": "VNDA",
+      "drug": "Tasimelteon",
+      "nct_id": "NCT04652882"
+    },
+    {
+      "ticker": "VNDA",
+      "drug": "Tradipitant",
+      "nct_id": "NCT06836557"
+    },
+    {
+      "ticker": "VNDA",
+      "drug": "Tradipitant",
+      "nct_id": "NCT07446439"
+    },
+    {
+      "ticker": "VNDA",
+      "drug": "VQW-765",
+      "nct_id": "NCT07221578"
+    }
+  ],
+  "finished_at": "2026-12-10T17:51:20.996832+00:00",
+  "stored_trials": 7491,
+  "phase2_programs": 992,
+  "master_programs": 134,
+  "review_trials": 3140,
+  "market_cap_verified_tickers": 413,
   "market_cap_listing_excluded_tickers": 1,
   "market_cap_source_unavailable": 7,
-  "market_cap_recent_cache_retained": 1
+  "market_cap_recent_cache_retained": 0
 }
