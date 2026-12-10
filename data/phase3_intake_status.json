@@ -1,16 +1,33 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-09T16:06:01.492026+00:00",
+  "started_at": "2026-12-10T17:51:47.776278+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4130,
-  "matched_posted_results": 107,
-  "new_records": 0,
-  "new_record_details": [],
+  "studies_checked": 4128,
+  "matched_posted_results": 106,
+  "new_records": 2,
+  "new_record_details": [
+    {
+      "ticker": "MNPR",
+      "drug": "ALXN1840 | Standard of Care",
+      "nct_id": "NCT05047523",
+      "results_posted_at": "2024-10-15",
+      "source_url": "https://clinicaltrials.gov/study/NCT05047523",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "ABBV",
+      "drug": "Cariprazine Flexible Dose",
+      "nct_id": "NCT04578756",
+      "results_posted_at": "2026-12-10",
+      "source_url": "https://clinicaltrials.gov/study/NCT04578756",
+      "verification_status": "REGISTERED_RESULTS_POSTED"
+    }
+  ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-09T16:06:12.222232+00:00",
-  "stored_results": 2515,
+  "finished_at": "2026-12-10T17:51:57.632634+00:00",
+  "stored_results": 2517,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
