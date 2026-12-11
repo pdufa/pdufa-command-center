@@ -1,33 +1,41 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-10T17:51:47.776278+00:00",
+  "started_at": "2026-12-11T19:09:18.374276+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4128,
-  "matched_posted_results": 106,
-  "new_records": 2,
+  "studies_checked": 4148,
+  "matched_posted_results": 105,
+  "new_records": 3,
   "new_record_details": [
     {
-      "ticker": "MNPR",
-      "drug": "ALXN1840 | Standard of Care",
-      "nct_id": "NCT05047523",
-      "results_posted_at": "2024-10-15",
-      "source_url": "https://clinicaltrials.gov/study/NCT05047523",
+      "ticker": "AZN",
+      "drug": "Ceralasertib | Docetaxel | Durvalumab",
+      "nct_id": "NCT05450692",
+      "results_posted_at": "2026-12-11",
+      "source_url": "https://clinicaltrials.gov/study/NCT05450692",
       "verification_status": "DRUG_IDENTITY_REVIEW"
     },
     {
-      "ticker": "ABBV",
-      "drug": "Cariprazine Flexible Dose",
-      "nct_id": "NCT04578756",
-      "results_posted_at": "2026-12-10",
-      "source_url": "https://clinicaltrials.gov/study/NCT04578756",
-      "verification_status": "REGISTERED_RESULTS_POSTED"
+      "ticker": "TBPH",
+      "drug": "Ampreloxetine | Placebo",
+      "nct_id": "NCT05696717",
+      "results_posted_at": "2026-12-11",
+      "source_url": "https://clinicaltrials.gov/study/NCT05696717",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "MNPR",
+      "drug": "ALXN1840 | SoC Therapy",
+      "nct_id": "NCT03403205",
+      "results_posted_at": "2023-10-10",
+      "source_url": "https://clinicaltrials.gov/study/NCT03403205",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
     }
   ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-10T17:51:57.632634+00:00",
-  "stored_results": 2517,
+  "finished_at": "2026-12-11T19:09:25.208562+00:00",
+  "stored_results": 2520,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
