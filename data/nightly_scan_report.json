@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-11T19:10:06.136855+00:00",
-  "latest_run_id": 48853530507,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48853530507",
-  "latest_run_started_at_utc": "2026-12-11T19:00:37Z",
+  "updated_at_utc": "2026-12-12T17:53:06.924008+00:00",
+  "latest_run_id": 49005581790,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49005581790",
+  "latest_run_started_at_utc": "2026-12-12T17:44:14Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
   "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-12-11T19:10:06.136873+00:00",
+    "checked_at_utc": "2026-12-12T17:53:06.924045+00:00",
     "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
@@ -19,54 +19,54 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 48853530507,
+      "run_id": 49005581790,
       "new_records": null,
-      "changed_trials_this_execution": 65,
+      "changed_trials_this_execution": 0,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11773,
-        "tracked_trials_total": 11773,
+        "tracked_trials_checked": 11777,
+        "tracked_trials_total": 11777,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-11T19:05:44.392507+00:00",
+      "collected_at_utc": "2026-12-12T17:48:46.516692+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48853530507"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49005581790"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 48853530507,
+      "run_id": 49005581790,
       "new_records": null,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 15535,
-        "matched_trials": 3750,
+        "studies_checked": 15516,
+        "matched_trials": 3744,
         "registry_companies": 717,
-        "market_cap_source_unavailable": 7
+        "market_cap_source_unavailable": 6
       },
       "collector_status": "COMPLETE WITH WARNINGS",
-      "collected_at_utc": "2026-12-11T19:08:51.534386+00:00",
+      "collected_at_utc": "2026-12-12T17:52:05.020472+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48853530507"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49005581790"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 48853530507,
-      "new_records": 3,
+      "run_id": 49005581790,
+      "new_records": 0,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
@@ -77,34 +77,9 @@
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-11T19:09:25.251322+00:00",
-      "new_record_details": [
-        {
-          "ticker": "AZN",
-          "drug": "Ceralasertib | Docetaxel | Durvalumab",
-          "nct_id": "NCT05450692",
-          "results_posted_at": "2026-12-11",
-          "source_url": "https://clinicaltrials.gov/study/NCT05450692",
-          "verification_status": "DRUG_IDENTITY_REVIEW"
-        },
-        {
-          "ticker": "TBPH",
-          "drug": "Ampreloxetine | Placebo",
-          "nct_id": "NCT05696717",
-          "results_posted_at": "2026-12-11",
-          "source_url": "https://clinicaltrials.gov/study/NCT05696717",
-          "verification_status": "DRUG_IDENTITY_REVIEW"
-        },
-        {
-          "ticker": "MNPR",
-          "drug": "ALXN1840 | SoC Therapy",
-          "nct_id": "NCT03403205",
-          "results_posted_at": "2023-10-10",
-          "source_url": "https://clinicaltrials.gov/study/NCT03403205",
-          "verification_status": "DRUG_IDENTITY_REVIEW"
-        }
-      ],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48853530507"
+      "collected_at_utc": "2026-12-12T17:52:35.650648+00:00",
+      "new_record_details": [],
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49005581790"
     }
   ],
   "metrics": {
@@ -121,6 +96,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 49005581790,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49005581790",
+      "started_at_utc": "2026-12-12T17:44:14Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 48853530507,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/48853530507",
@@ -405,16 +390,6 @@
       "run_id": 43555705370,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/43555705370",
       "started_at_utc": "2026-11-14T04:15:14Z",
-      "run_conclusion": null,
-      "status": "PARTIAL",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 0
-    },
-    {
-      "run_id": 43364293480,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/43364293480",
-      "started_at_utc": "2026-11-13T04:15:14Z",
       "run_conclusion": null,
       "status": "PARTIAL",
       "new_records": null,
