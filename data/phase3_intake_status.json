@@ -1,6 +1,6 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-12T17:52:26.882993+00:00",
+  "started_at": "2026-12-13T17:10:46.240601+00:00",
   "registry_companies": 717,
   "pages": 5,
   "studies_checked": 4148,
@@ -9,7 +9,7 @@
   "new_record_details": [],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-12T17:52:35.573350+00:00",
+  "finished_at": "2026-12-13T17:10:53.412233+00:00",
   "stored_results": 2520,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
