@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-13T17:11:26.331422+00:00",
-  "latest_run_id": 49137773909,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49137773909",
-  "latest_run_started_at_utc": "2026-12-13T17:01:40Z",
+  "updated_at_utc": "2026-12-14T18:45:11.336388+00:00",
+  "latest_run_id": 49361571197,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49361571197",
+  "latest_run_started_at_utc": "2026-12-14T18:33:13Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
   "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-12-13T17:11:26.331438+00:00",
+    "checked_at_utc": "2026-12-14T18:45:11.336404+00:00",
     "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
@@ -19,67 +19,92 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 49137773909,
+      "run_id": 49361571197,
       "new_records": null,
-      "changed_trials_this_execution": 0,
+      "changed_trials_this_execution": 63,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11777,
-        "tracked_trials_total": 11777,
+        "tracked_trials_checked": 11778,
+        "tracked_trials_total": 11778,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-13T17:07:09.921308+00:00",
+      "collected_at_utc": "2026-12-14T18:38:16.145072+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49137773909"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49361571197"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 49137773909,
+      "run_id": 49361571197,
       "new_records": null,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 15499,
-        "matched_trials": 3740,
+        "studies_checked": 38109,
+        "matched_trials": 7377,
         "registry_companies": 717,
-        "market_cap_source_unavailable": 6
+        "market_cap_source_unavailable": 26
       },
       "collector_status": "COMPLETE WITH WARNINGS",
-      "collected_at_utc": "2026-12-13T17:10:21.213879+00:00",
+      "collected_at_utc": "2026-12-14T18:42:15.030373+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49137773909"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49361571197"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 49137773909,
-      "new_records": 0,
+      "run_id": 49361571197,
+      "new_records": 3,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 4148,
-        "matched_posted_results": 105,
+        "studies_checked": 50392,
+        "matched_posted_results": 2515,
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-13T17:10:53.474597+00:00",
-      "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49137773909"
+      "collected_at_utc": "2026-12-14T18:44:35.454501+00:00",
+      "new_record_details": [
+        {
+          "ticker": "ABBV",
+          "drug": "Atogepant 60 mg",
+          "nct_id": "NCT04686136",
+          "results_posted_at": "2026-12-14",
+          "source_url": "https://clinicaltrials.gov/study/NCT04686136",
+          "verification_status": "REGISTERED_RESULTS_POSTED"
+        },
+        {
+          "ticker": "RXRX",
+          "drug": "Placebo | REC-2282",
+          "nct_id": "NCT05130866",
+          "results_posted_at": "2026-12-14",
+          "source_url": "https://clinicaltrials.gov/study/NCT05130866",
+          "verification_status": "DRUG_IDENTITY_REVIEW"
+        },
+        {
+          "ticker": "AZN",
+          "drug": "Medi-546 | Placebo",
+          "nct_id": "NCT04877691",
+          "results_posted_at": "2026-12-14",
+          "source_url": "https://clinicaltrials.gov/study/NCT04877691",
+          "verification_status": "DRUG_IDENTITY_REVIEW"
+        }
+      ],
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49361571197"
     }
   ],
   "metrics": {
@@ -96,6 +121,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 49361571197,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49361571197",
+      "started_at_utc": "2026-12-14T18:33:13Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 49137773909,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/49137773909",
@@ -380,16 +415,6 @@
       "run_id": 43852644146,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/43852644146",
       "started_at_utc": "2026-11-16T10:52:03Z",
-      "run_conclusion": null,
-      "status": "PARTIAL",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 0
-    },
-    {
-      "run_id": 43675942382,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/43675942382",
-      "started_at_utc": "2026-11-15T04:15:16Z",
       "run_conclusion": null,
       "status": "PARTIAL",
       "new_records": null,
