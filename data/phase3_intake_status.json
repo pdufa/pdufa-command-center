@@ -1,40 +1,15 @@
 {
-  "mode": "backfill",
-  "started_at": "2026-12-14T18:42:36.142359+00:00",
+  "mode": "daily",
+  "started_at": "2026-12-15T22:47:00.678726+00:00",
   "registry_companies": 717,
-  "pages": 51,
-  "studies_checked": 50392,
-  "matched_posted_results": 2515,
-  "new_records": 3,
-  "new_record_details": [
-    {
-      "ticker": "ABBV",
-      "drug": "Atogepant 60 mg",
-      "nct_id": "NCT04686136",
-      "results_posted_at": "2026-12-14",
-      "source_url": "https://clinicaltrials.gov/study/NCT04686136",
-      "verification_status": "REGISTERED_RESULTS_POSTED"
-    },
-    {
-      "ticker": "RXRX",
-      "drug": "Placebo | REC-2282",
-      "nct_id": "NCT05130866",
-      "results_posted_at": "2026-12-14",
-      "source_url": "https://clinicaltrials.gov/study/NCT05130866",
-      "verification_status": "DRUG_IDENTITY_REVIEW"
-    },
-    {
-      "ticker": "AZN",
-      "drug": "Medi-546 | Placebo",
-      "nct_id": "NCT04877691",
-      "results_posted_at": "2026-12-14",
-      "source_url": "https://clinicaltrials.gov/study/NCT04877691",
-      "verification_status": "DRUG_IDENTITY_REVIEW"
-    }
-  ],
+  "pages": 5,
+  "studies_checked": 4150,
+  "matched_posted_results": 109,
+  "new_records": 0,
+  "new_record_details": [],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-14T18:44:35.350751+00:00",
+  "finished_at": "2026-12-15T22:47:06.226064+00:00",
   "stored_results": 2523,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
