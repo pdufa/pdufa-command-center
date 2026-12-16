@@ -18,8 +18,8 @@
     "strict_entry_gate_shortlist_count": null,
     "verified_phase3_tracking": null
   },
-  "generated_at_pacific": "2026-12-16T14:07:03.055673-08:00",
-  "generated_at_utc": "2026-12-16T22:07:03.055673+00:00",
+  "generated_at_pacific": "2026-12-16T14:12:57.509952-08:00",
+  "generated_at_utc": "2026-12-16T22:12:57.509952+00:00",
   "notice": "Read-only snapshot. SEC-verified individual closings do not prove two independent post-Phase-3 financings. A pending/stale component must not be represented as newly verified.",
   "overnight_scan_window_started_pacific": "2026-12-15T20:00:00-08:00",
   "publication_delayed_after_6am": true,
