@@ -1,7 +1,7 @@
 {
   "clinical": {
     "overnight_report_published": false,
-    "published_at_utc": "2026-12-08T14:05:40.326958+00:00",
+    "published_at_utc": "2026-12-16T14:07:38.798769+00:00",
     "runs": {},
     "source_run_url": null,
     "status": "PENDING_OR_STALE"
@@ -18,23 +18,23 @@
     "strict_entry_gate_shortlist_count": null,
     "verified_phase3_tracking": null
   },
-  "generated_at_pacific": "2026-12-08T16:43:57.128386-08:00",
-  "generated_at_utc": "2026-12-09T00:43:57.128386+00:00",
+  "generated_at_pacific": "2026-12-16T14:07:03.055673-08:00",
+  "generated_at_utc": "2026-12-16T22:07:03.055673+00:00",
   "notice": "Read-only snapshot. SEC-verified individual closings do not prove two independent post-Phase-3 financings. A pending/stale component must not be represented as newly verified.",
-  "overnight_scan_window_started_pacific": "2026-12-07T20:00:00-08:00",
+  "overnight_scan_window_started_pacific": "2026-12-15T20:00:00-08:00",
   "publication_delayed_after_6am": true,
   "readiness": "OVERNIGHT_REPORTS_PENDING_OR_STALE",
   "report_type": "PDUFA_6AM_PACIFIC_MORNING_RESULTS",
   "scheduled_display_time_pacific": "06:00",
   "schema_version": 1,
-  "snapshot_date_pacific": "2026-12-08",
+  "snapshot_date_pacific": "2026-12-16",
   "sources": {
     "new_claims": null,
     "newly_resolved_claims": null,
     "overnight_report_published": false,
     "public_ir_sec_leads_checked": null,
     "public_ir_sec_recheck_status": "PENDING_OR_STALE",
-    "published_at_utc": "2026-12-08T14:20:56.115504+00:00",
+    "published_at_utc": "2026-12-16T14:21:45.151738+00:00",
     "required_findings_cleared": null,
     "required_findings_due": null,
     "required_findings_unresolved": null,
