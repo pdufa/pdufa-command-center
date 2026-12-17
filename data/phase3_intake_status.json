@@ -1,15 +1,15 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-16T14:07:04.938808+00:00",
+  "started_at": "2026-12-17T09:33:58.781093+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4157,
+  "studies_checked": 4114,
   "matched_posted_results": 108,
   "new_records": 0,
   "new_record_details": [],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-16T14:07:10.294723+00:00",
+  "finished_at": "2026-12-17T09:34:10.524998+00:00",
   "stored_results": 2523,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
