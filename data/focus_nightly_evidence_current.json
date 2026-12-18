@@ -2,8 +2,17 @@
   "applicationCrosswalkAsOf": "2026-11-07",
   "applicationCrosswalkState": "PARTIAL",
   "kind": "FOCUS_NIGHTLY_PRIMARY_SOURCE_MONITOR_NOT_FDA_PREDICTIONS",
-  "pacificDate": "2026-12-17",
-  "reassessmentQueue": [],
+  "pacificDate": "2026-12-18",
+  "reassessmentQueue": [
+    {
+      "action": "INDEPENDENT_PHASE_FIRST_SCIENCE_AND_FDA_REGULATORY_REVIEW",
+      "cycleId": "phvs-ondemand",
+      "ncts": [
+        "NCT06343779"
+      ],
+      "reason": "NEW_OR_CHANGED_REGISTRY_EVIDENCE"
+    }
+  ],
   "researchPolicy": {
     "FDAOutcomeDetermined": false,
     "independentMedicalReviewComplete": false,
@@ -13,17 +22,17 @@
     "trialMembershipOrSheetWrites": false,
     "unchangedEvidenceNotNewValidation": true
   },
-  "rosterSnapshotAsOf": "2026-12-16",
-  "runAtUTC": "2026-12-17T12:53:08.691316+00:00",
+  "rosterSnapshotAsOf": "2026-12-17",
+  "runAtUTC": "2026-12-18T12:32:57.701439+00:00",
   "schemaVersion": 1,
   "sourceAuthority": "ClinicalTrials.gov API v2; exact-NCT public records",
   "sourceRecoveryQueue": [],
   "summary": {
     "applicationCycles": 23,
     "focusTrials": 32,
-    "newOrChangedEvidenceTrials": 0,
+    "newOrChangedEvidenceTrials": 1,
     "predictionProbabilitiesUpdated": 0,
-    "reassessmentQueueCycles": 0,
+    "reassessmentQueueCycles": 1,
     "scientificAssessmentsRevalidated": 0,
     "sourceRetrieved": 32,
     "sourceUnavailable": 0,
@@ -662,7 +671,7 @@
       ],
       "calibratedProbability": null,
       "company": "Pharvaris N.V.",
-      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
+      "delta": "REGISTRY_EVIDENCE_CHANGED",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://ir.pharvaris.com/news-releases/news-release-details/pharvaris-announces-fda-acceptance-new-drug-application",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
@@ -670,14 +679,14 @@
       "phase": [
         "PHASE3"
       ],
-      "postedRegistryResults": false,
+      "postedRegistryResults": true,
       "primaryCompletion": "2025-10-17",
       "registeredPrimaryOutcomeCount": 1,
-      "registeredSeriousAdverseEventModule": false,
+      "registeredSeriousAdverseEventModule": true,
       "registryStatus": "COMPLETED",
       "registryUpdated": null,
       "scientificSignoff": false,
-      "sourceHash": "561e145427a2a33dc2c82f1ac1769757474cbf4d1de6ad83848d084a2ffe6fd0",
+      "sourceHash": "c8e24dff2a01f716eb6712940912d98b6dfdd413a0a0db503b916ebf5381fed0",
       "sourceStatus": "OFFICIAL_REGISTRY_RETRIEVED",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06343779",
       "ticker": "PHVS"
