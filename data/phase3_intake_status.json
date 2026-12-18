@@ -1,16 +1,41 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-17T09:33:58.781093+00:00",
+  "started_at": "2026-12-18T09:34:25.778922+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4114,
-  "matched_posted_results": 108,
-  "new_records": 0,
-  "new_record_details": [],
+  "studies_checked": 4122,
+  "matched_posted_results": 111,
+  "new_records": 3,
+  "new_record_details": [
+    {
+      "ticker": "SNY",
+      "drug": "Placebo | Tolebrutinib",
+      "nct_id": "NCT04458051",
+      "results_posted_at": "2026-12-17",
+      "source_url": "https://clinicaltrials.gov/study/NCT04458051",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "SNY",
+      "drug": "Eliglustat GZ385660 | Imiglucerase GZ437843",
+      "nct_id": "NCT03485677",
+      "results_posted_at": "2026-12-17",
+      "source_url": "https://clinicaltrials.gov/study/NCT03485677",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "NVAX",
+      "drug": "NVX-CoV2705 Vaccine",
+      "nct_id": "NCT06409663",
+      "results_posted_at": "2026-12-17",
+      "source_url": "https://clinicaltrials.gov/study/NCT06409663",
+      "verification_status": "REGISTERED_RESULTS_POSTED"
+    }
+  ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-17T09:34:10.524998+00:00",
-  "stored_results": 2523,
+  "finished_at": "2026-12-18T09:34:30.530110+00:00",
+  "stored_results": 2526,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
