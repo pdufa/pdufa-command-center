@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-19T09:18:33.214225+00:00",
-  "latest_run_id": 50467672876,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50467672876",
-  "latest_run_started_at_utc": "2026-12-19T08:54:07Z",
+  "updated_at_utc": "2026-12-20T09:24:51.489239+00:00",
+  "latest_run_id": 50604883542,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50604883542",
+  "latest_run_started_at_utc": "2026-12-20T09:00:17Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
   "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-12-19T09:18:33.214243+00:00",
+    "checked_at_utc": "2026-12-20T09:24:51.489255+00:00",
     "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
@@ -19,53 +19,53 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 50467672876,
+      "run_id": 50604883542,
       "new_records": null,
-      "changed_trials_this_execution": 51,
+      "changed_trials_this_execution": 0,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11788,
-        "tracked_trials_total": 11788,
+        "tracked_trials_checked": 11789,
+        "tracked_trials_total": 11789,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-19T08:59:03.893643+00:00",
+      "collected_at_utc": "2026-12-20T09:05:30.309562+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50467672876"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50604883542"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 50467672876,
+      "run_id": 50604883542,
       "new_records": null,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 15507,
-        "matched_trials": 3730,
+        "studies_checked": 15487,
+        "matched_trials": 3725,
         "registry_companies": 717,
         "market_cap_source_unavailable": 420
       },
       "collector_status": "COMPLETE WITH WARNINGS",
-      "collected_at_utc": "2026-12-19T09:17:05.969527+00:00",
+      "collected_at_utc": "2026-12-20T09:23:36.162186+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50467672876"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50604883542"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 50467672876,
+      "run_id": 50604883542,
       "new_records": 0,
       "changed_trials_this_execution": null,
       "errors_count": 0,
@@ -77,9 +77,9 @@
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-19T09:17:54.568732+00:00",
+      "collected_at_utc": "2026-12-20T09:24:15.968467+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50467672876"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50604883542"
     }
   ],
   "metrics": {
@@ -96,6 +96,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 50604883542,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50604883542",
+      "started_at_utc": "2026-12-20T09:00:17Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 50467672876,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/50467672876",
@@ -380,16 +390,6 @@
       "run_id": 44865183662,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/44865183662",
       "started_at_utc": "2026-11-21T04:15:18Z",
-      "run_conclusion": null,
-      "status": "PARTIAL",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 0
-    },
-    {
-      "run_id": 44673169211,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/44673169211",
-      "started_at_utc": "2026-11-20T04:15:18Z",
       "run_conclusion": null,
       "status": "PARTIAL",
       "new_records": null,
