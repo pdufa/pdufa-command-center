@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T10:28:11+00:00",
+  "generated_at_utc": "2026-12-23T10:12:02+00:00",
   "source_checks": [
     {
       "Source": "Clinical trial pipeline",
       "Collector status": "COMPLETE WITH WARNINGS",
       "Freshness": "RECENT",
       "Health": "RECENT WITH WARNINGS",
-      "Last checked UTC": "2026-12-22T10:14:54.548273+00:00",
-      "Details": "7510 exact ticker+NCT records; scope is not exhaustive",
+      "Last checked UTC": "2026-12-23T09:57:44.486457+00:00",
+      "Details": "7517 exact ticker+NCT records; scope is not exhaustive",
       "Blocked records": 0
     },
     {
@@ -15,8 +15,8 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-22T10:15:27.880531+00:00",
-      "Details": "2527 saved result observations; registry postings and issuer releases are separate; outcomes require clinical review",
+      "Last checked UTC": "2026-12-23T09:58:17.111448+00:00",
+      "Details": "2528 saved result observations; registry postings and issuer releases are separate; outcomes require clinical review",
       "Blocked records": 0
     },
     {
@@ -51,7 +51,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-22T10:14:39.218295+00:00",
+      "Last checked UTC": "2026-12-23T09:57:29.154501+00:00",
       "Details": "0 provider-labeled quotes; price/volume not included",
       "Blocked records": 0
     },
@@ -69,16 +69,16 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-22T10:27:41.850394+00:00",
+      "Last checked UTC": "2026-12-23T10:11:29.765794+00:00",
       "Details": "34/34 recent session quotes; not a stability certification",
       "Blocked records": 0
     }
   ],
-  "trial_rows": 7510,
+  "trial_rows": 7517,
   "financing_events": 38,
-  "review_priority_rows": 7510,
-  "review_priority_ranked": 1875,
-  "review_priority_excluded": 5635,
+  "review_priority_rows": 7517,
+  "review_priority_ranked": 1876,
+  "review_priority_excluded": 5641,
   "review_priority_rubric": "REVIEW-PRIORITY-V1",
   "market_eod_rows": 34,
   "listing_exclusions": [
