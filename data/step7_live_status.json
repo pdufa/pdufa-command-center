@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-23T10:12:02+00:00",
+  "generated_at_utc": "2026-12-24T10:28:48+00:00",
   "source_checks": [
     {
       "Source": "Clinical trial pipeline",
       "Collector status": "COMPLETE WITH WARNINGS",
       "Freshness": "RECENT",
       "Health": "RECENT WITH WARNINGS",
-      "Last checked UTC": "2026-12-23T09:57:44.486457+00:00",
+      "Last checked UTC": "2026-12-24T10:15:11.438608+00:00",
       "Details": "7517 exact ticker+NCT records; scope is not exhaustive",
       "Blocked records": 0
     },
@@ -15,7 +15,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-23T09:58:17.111448+00:00",
+      "Last checked UTC": "2026-12-24T10:16:03.150592+00:00",
       "Details": "2528 saved result observations; registry postings and issuer releases are separate; outcomes require clinical review",
       "Blocked records": 0
     },
@@ -51,7 +51,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-23T09:57:29.154501+00:00",
+      "Last checked UTC": "2026-12-24T10:14:56.200146+00:00",
       "Details": "0 provider-labeled quotes; price/volume not included",
       "Blocked records": 0
     },
@@ -69,7 +69,7 @@
       "Collector status": "COMPLETE",
       "Freshness": "RECENT",
       "Health": "RECENT",
-      "Last checked UTC": "2026-12-23T10:11:29.765794+00:00",
+      "Last checked UTC": "2026-12-24T10:28:16.417244+00:00",
       "Details": "34/34 recent session quotes; not a stability certification",
       "Blocked records": 0
     }
