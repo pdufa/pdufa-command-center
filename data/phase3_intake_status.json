@@ -1,24 +1,15 @@
 {
   "mode": "daily",
-  "started_at": "2026-12-23T09:58:09.647075+00:00",
+  "started_at": "2026-12-24T10:15:58.459150+00:00",
   "registry_companies": 717,
   "pages": 5,
-  "studies_checked": 4125,
-  "matched_posted_results": 114,
-  "new_records": 1,
-  "new_record_details": [
-    {
-      "ticker": "RIGL",
-      "drug": "Fostamatinib and Standard of care may consist of antibiotics, antiviral drugs (eg, remdesivir), systemic corticosteroids (eg, dexamethasone), BTK/PI3K/JAK inhibitors or cytokine-t | Placebo and Standard of care may consist of antibiotics, antiviral drugs (eg, remdesivir), systemic corticosteroids (eg, dexamethasone), BTK/PI3K/JAK inhibitors or cytokine-t",
-      "nct_id": "NCT04629703",
-      "results_posted_at": "2026-12-22",
-      "source_url": "https://clinicaltrials.gov/study/NCT04629703",
-      "verification_status": "DRUG_IDENTITY_REVIEW"
-    }
-  ],
+  "studies_checked": 4085,
+  "matched_posted_results": 113,
+  "new_records": 0,
+  "new_record_details": [],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-23T09:58:17.111448+00:00",
+  "finished_at": "2026-12-24T10:16:03.150592+00:00",
   "stored_results": 2528,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
