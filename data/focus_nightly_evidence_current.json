@@ -2,7 +2,7 @@
   "applicationCrosswalkAsOf": "2026-11-07",
   "applicationCrosswalkState": "PARTIAL",
   "kind": "FOCUS_NIGHTLY_PRIMARY_SOURCE_MONITOR_NOT_FDA_PREDICTIONS",
-  "pacificDate": "2026-12-24",
+  "pacificDate": "2026-12-25",
   "reassessmentQueue": [],
   "researchPolicy": {
     "FDAOutcomeDetermined": false,
@@ -14,7 +14,7 @@
     "unchangedEvidenceNotNewValidation": true
   },
   "rosterSnapshotAsOf": "2026-12-23",
-  "runAtUTC": "2026-12-24T13:42:50.277983+00:00",
+  "runAtUTC": "2026-12-25T13:35:46.691542+00:00",
   "schemaVersion": 1,
   "sourceAuthority": "ClinicalTrials.gov API v2; exact-NCT public records",
   "sourceRecoveryQueue": [],
