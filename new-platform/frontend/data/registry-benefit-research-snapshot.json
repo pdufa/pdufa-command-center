@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "censusAsOf": "2026-10-26",
-  "scanStartedAt": "2026-12-25T17:50:57.994Z",
+  "scanStartedAt": "2026-12-26T16:53:48.504Z",
   "scanned": 375,
   "successful": 375,
   "failed": 0,
@@ -10,7 +10,7 @@
     {
       "nctId": "NCT02249988",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02249988",
-      "retrievedAt": "2026-12-25T17:50:58.269Z",
+      "retrievedAt": "2026-12-26T16:53:48.662Z",
       "sourceUpdated": "2017-01-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -40,7 +40,7 @@
     {
       "nctId": "NCT05507203",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05507203",
-      "retrievedAt": "2026-12-25T17:50:58.271Z",
+      "retrievedAt": "2026-12-26T16:53:48.666Z",
       "sourceUpdated": "2026-09-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -449,7 +449,7 @@
     {
       "nctId": "NCT05507216",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05507216",
-      "retrievedAt": "2026-12-25T17:50:58.274Z",
+      "retrievedAt": "2026-12-26T16:53:48.669Z",
       "sourceUpdated": "2026-09-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -838,7 +838,7 @@
     {
       "nctId": "NCT00477672",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00477672",
-      "retrievedAt": "2026-12-25T17:50:58.615Z",
+      "retrievedAt": "2026-12-26T16:53:48.940Z",
       "sourceUpdated": "2017-05-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -1270,7 +1270,7 @@
     {
       "nctId": "NCT00550238",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00550238",
-      "retrievedAt": "2026-12-25T17:50:58.614Z",
+      "retrievedAt": "2026-12-26T16:53:48.944Z",
       "sourceUpdated": "2019-06-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -2115,7 +2115,7 @@
     {
       "nctId": "NCT00658567",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00658567",
-      "retrievedAt": "2026-12-25T17:50:58.612Z",
+      "retrievedAt": "2026-12-26T16:53:48.946Z",
       "sourceUpdated": "2017-05-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -2387,7 +2387,7 @@
     {
       "nctId": "NCT01174004",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01174004",
-      "retrievedAt": "2026-12-25T17:50:58.948Z",
+      "retrievedAt": "2026-12-26T16:53:49.218Z",
       "sourceUpdated": "2014-03-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -2793,7 +2793,7 @@
     {
       "nctId": "NCT02970292",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02970292",
-      "retrievedAt": "2026-12-25T17:50:58.956Z",
+      "retrievedAt": "2026-12-26T16:53:49.221Z",
       "sourceUpdated": "2020-06-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -3192,7 +3192,7 @@
     {
       "nctId": "NCT03325556",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03325556",
-      "retrievedAt": "2026-12-25T17:50:58.955Z",
+      "retrievedAt": "2026-12-26T16:53:49.224Z",
       "sourceUpdated": "2021-06-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -3904,7 +3904,7 @@
     {
       "nctId": "NCT03575052",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03575052",
-      "retrievedAt": "2026-12-25T17:50:59.290Z",
+      "retrievedAt": "2026-12-26T16:53:49.498Z",
       "sourceUpdated": "2024-12-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -4279,7 +4279,7 @@
     {
       "nctId": "NCT03623321",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03623321",
-      "retrievedAt": "2026-12-25T17:50:59.295Z",
+      "retrievedAt": "2026-12-26T16:53:49.495Z",
       "sourceUpdated": "2024-12-20",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -4754,7 +4754,7 @@
     {
       "nctId": "NCT03968159",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03968159",
-      "retrievedAt": "2026-12-25T17:50:59.302Z",
+      "retrievedAt": "2026-12-26T16:53:49.501Z",
       "sourceUpdated": "2021-11-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -5047,7 +5047,7 @@
     {
       "nctId": "NCT04181723",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04181723",
-      "retrievedAt": "2026-12-25T17:50:59.636Z",
+      "retrievedAt": "2026-12-26T16:53:49.775Z",
       "sourceUpdated": "2024-04-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -5409,7 +5409,7 @@
     {
       "nctId": "NCT04279314",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04279314",
-      "retrievedAt": "2026-12-25T17:50:59.637Z",
+      "retrievedAt": "2026-12-26T16:53:49.773Z",
       "sourceUpdated": "2024-04-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6120,7 +6120,7 @@
     {
       "nctId": "NCT04531982",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04531982",
-      "retrievedAt": "2026-12-25T17:50:59.640Z",
+      "retrievedAt": "2026-12-26T16:53:49.780Z",
       "sourceUpdated": "2025-08-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6296,7 +6296,7 @@
     {
       "nctId": "NCT05523895",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05523895",
-      "retrievedAt": "2026-12-25T17:50:59.983Z",
+      "retrievedAt": "2026-12-26T16:53:50.051Z",
       "sourceUpdated": "2025-08-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6373,7 +6373,7 @@
     {
       "nctId": "NCT06173531",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06173531",
-      "retrievedAt": "2026-12-25T17:50:59.977Z",
+      "retrievedAt": "2026-12-26T16:53:50.050Z",
       "sourceUpdated": "2026-10-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6500,7 +6500,7 @@
     {
       "nctId": "NCT01188187",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01188187",
-      "retrievedAt": "2026-12-25T17:50:59.977Z",
+      "retrievedAt": "2026-12-26T16:53:50.054Z",
       "sourceUpdated": "2016-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6532,7 +6532,7 @@
     {
       "nctId": "NCT01578655",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01578655",
-      "retrievedAt": "2026-12-25T17:51:00.319Z",
+      "retrievedAt": "2026-12-26T16:53:50.326Z",
       "sourceUpdated": "2016-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6563,7 +6563,7 @@
     {
       "nctId": "NCT01630733",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01630733",
-      "retrievedAt": "2026-12-25T17:51:00.320Z",
+      "retrievedAt": "2026-12-26T16:53:50.325Z",
       "sourceUpdated": "2026-04-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -6593,7 +6593,7 @@
     {
       "nctId": "NCT04576949",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04576949",
-      "retrievedAt": "2026-12-25T17:51:00.320Z",
+      "retrievedAt": "2026-12-26T16:53:50.327Z",
       "sourceUpdated": "2026-01-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -7242,7 +7242,7 @@
     {
       "nctId": "NCT05206370",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05206370",
-      "retrievedAt": "2026-12-25T17:51:00.661Z",
+      "retrievedAt": "2026-12-26T16:53:50.602Z",
       "sourceUpdated": "2026-01-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -7831,7 +7831,7 @@
     {
       "nctId": "NCT06435221",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06435221",
-      "retrievedAt": "2026-12-25T17:51:00.671Z",
+      "retrievedAt": "2026-12-26T16:53:50.598Z",
       "sourceUpdated": "2025-11-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -7861,7 +7861,7 @@
     {
       "nctId": "NCT02667236",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02667236",
-      "retrievedAt": "2026-12-25T17:51:00.660Z",
+      "retrievedAt": "2026-12-26T16:53:50.604Z",
       "sourceUpdated": "2018-02-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -8082,7 +8082,7 @@
     {
       "nctId": "NCT02667275",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02667275",
-      "retrievedAt": "2026-12-25T17:51:01.007Z",
+      "retrievedAt": "2026-12-26T16:53:50.878Z",
       "sourceUpdated": "2018-02-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -8363,7 +8363,7 @@
     {
       "nctId": "NCT02667288",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02667288",
-      "retrievedAt": "2026-12-25T17:51:01.000Z",
+      "retrievedAt": "2026-12-26T16:53:50.877Z",
       "sourceUpdated": "2018-02-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -8422,7 +8422,7 @@
     {
       "nctId": "NCT03687372",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03687372",
-      "retrievedAt": "2026-12-25T17:51:01.006Z",
+      "retrievedAt": "2026-12-26T16:53:50.880Z",
       "sourceUpdated": "2020-10-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -8660,7 +8660,7 @@
     {
       "nctId": "NCT03691831",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03691831",
-      "retrievedAt": "2026-12-25T17:51:01.339Z",
+      "retrievedAt": "2026-12-26T16:53:51.155Z",
       "sourceUpdated": "2020-10-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -8913,7 +8913,7 @@
     {
       "nctId": "NCT03812510",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03812510",
-      "retrievedAt": "2026-12-25T17:51:01.352Z",
+      "retrievedAt": "2026-12-26T16:53:51.154Z",
       "sourceUpdated": "2020-11-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -9202,7 +9202,7 @@
     {
       "nctId": "NCT00538915",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00538915",
-      "retrievedAt": "2026-12-25T17:51:01.341Z",
+      "retrievedAt": "2026-12-26T16:53:51.156Z",
       "sourceUpdated": "2021-07-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -9357,7 +9357,7 @@
     {
       "nctId": "NCT01814800",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01814800",
-      "retrievedAt": "2026-12-25T17:51:01.680Z",
+      "retrievedAt": "2026-12-26T16:53:51.429Z",
       "sourceUpdated": "2016-10-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -10015,7 +10015,7 @@
     {
       "nctId": "NCT03548220",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03548220",
-      "retrievedAt": "2026-12-25T17:51:01.692Z",
+      "retrievedAt": "2026-12-26T16:53:51.431Z",
       "sourceUpdated": "2022-05-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -10611,7 +10611,7 @@
     {
       "nctId": "NCT03559699",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03559699",
-      "retrievedAt": "2026-12-25T17:51:01.686Z",
+      "retrievedAt": "2026-12-26T16:53:51.428Z",
       "sourceUpdated": "2022-01-04",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -10782,7 +10782,7 @@
     {
       "nctId": "NCT03853798",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03853798",
-      "retrievedAt": "2026-12-25T17:51:02.037Z",
+      "retrievedAt": "2026-12-26T16:53:51.709Z",
       "sourceUpdated": "2025-11-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -12935,7 +12935,7 @@
     {
       "nctId": "NCT00156923",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00156923",
-      "retrievedAt": "2026-12-25T17:51:02.030Z",
+      "retrievedAt": "2026-12-26T16:53:51.705Z",
       "sourceUpdated": "2017-07-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -13301,7 +13301,7 @@
     {
       "nctId": "NCT00501631",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00501631",
-      "retrievedAt": "2026-12-25T17:51:02.031Z",
+      "retrievedAt": "2026-12-26T16:53:51.704Z",
       "sourceUpdated": "2011-09-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -13821,7 +13821,7 @@
     {
       "nctId": "NCT00678418",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00678418",
-      "retrievedAt": "2026-12-25T17:51:02.374Z",
+      "retrievedAt": "2026-12-26T16:53:51.981Z",
       "sourceUpdated": "2017-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -14084,7 +14084,7 @@
     {
       "nctId": "NCT00834080",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00834080",
-      "retrievedAt": "2026-12-25T17:51:02.374Z",
+      "retrievedAt": "2026-12-26T16:53:51.980Z",
       "sourceUpdated": "2018-12-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -14149,7 +14149,7 @@
     {
       "nctId": "NCT01218958",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01218958",
-      "retrievedAt": "2026-12-25T17:51:02.378Z",
+      "retrievedAt": "2026-12-26T16:53:51.984Z",
       "sourceUpdated": "2017-07-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -14632,7 +14632,7 @@
     {
       "nctId": "NCT01218971",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01218971",
-      "retrievedAt": "2026-12-25T17:51:02.717Z",
+      "retrievedAt": "2026-12-26T16:53:52.258Z",
       "sourceUpdated": "2010-12-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -15313,7 +15313,7 @@
     {
       "nctId": "NCT01218997",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01218997",
-      "retrievedAt": "2026-12-25T17:51:02.710Z",
+      "retrievedAt": "2026-12-26T16:53:52.261Z",
       "sourceUpdated": "2011-01-04",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -15994,7 +15994,7 @@
     {
       "nctId": "NCT01469039",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01469039",
-      "retrievedAt": "2026-12-25T17:51:02.720Z",
+      "retrievedAt": "2026-12-26T16:53:52.262Z",
       "sourceUpdated": "2019-01-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -16385,7 +16385,7 @@
     {
       "nctId": "NCT01626456",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01626456",
-      "retrievedAt": "2026-12-25T17:51:03.053Z",
+      "retrievedAt": "2026-12-26T16:53:52.535Z",
       "sourceUpdated": "2018-09-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -17022,7 +17022,7 @@
     {
       "nctId": "NCT01895452",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01895452",
-      "retrievedAt": "2026-12-25T17:51:03.088Z",
+      "retrievedAt": "2026-12-26T16:53:52.537Z",
       "sourceUpdated": "2017-08-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -17202,7 +17202,7 @@
     {
       "nctId": "NCT02085135",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02085135",
-      "retrievedAt": "2026-12-25T17:51:03.054Z",
+      "retrievedAt": "2026-12-26T16:53:52.535Z",
       "sourceUpdated": "2019-08-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -17251,7 +17251,7 @@
     {
       "nctId": "NCT02141399",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02141399",
-      "retrievedAt": "2026-12-25T17:51:03.387Z",
+      "retrievedAt": "2026-12-26T16:53:52.815Z",
       "sourceUpdated": "2018-12-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -17846,7 +17846,7 @@
     {
       "nctId": "NCT02158533",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02158533",
-      "retrievedAt": "2026-12-25T17:51:03.393Z",
+      "retrievedAt": "2026-12-26T16:53:52.814Z",
       "sourceUpdated": "2019-08-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -18131,7 +18131,7 @@
     {
       "nctId": "NCT02158546",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02158546",
-      "retrievedAt": "2026-12-25T17:51:03.425Z",
+      "retrievedAt": "2026-12-26T16:53:52.811Z",
       "sourceUpdated": "2019-06-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -18275,7 +18275,7 @@
     {
       "nctId": "NCT02218008",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02218008",
-      "retrievedAt": "2026-12-25T17:51:03.729Z",
+      "retrievedAt": "2026-12-26T16:53:53.092Z",
       "sourceUpdated": "2019-08-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -18742,7 +18742,7 @@
     {
       "nctId": "NCT02537574",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02537574",
-      "retrievedAt": "2026-12-25T17:51:03.743Z",
+      "retrievedAt": "2026-12-26T16:53:53.091Z",
       "sourceUpdated": "2019-03-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19044,7 +19044,7 @@
     {
       "nctId": "NCT02634346",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02634346",
-      "retrievedAt": "2026-12-25T17:51:03.764Z",
+      "retrievedAt": "2026-12-26T16:53:53.091Z",
       "sourceUpdated": "2018-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19190,7 +19190,7 @@
     {
       "nctId": "NCT02669758",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02669758",
-      "retrievedAt": "2026-12-25T17:51:04.062Z",
+      "retrievedAt": "2026-12-26T16:53:53.368Z",
       "sourceUpdated": "2019-07-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19295,7 +19295,7 @@
     {
       "nctId": "NCT02694328",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02694328",
-      "retrievedAt": "2026-12-25T17:51:04.077Z",
+      "retrievedAt": "2026-12-26T16:53:53.366Z",
       "sourceUpdated": "2020-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19644,7 +19644,7 @@
     {
       "nctId": "NCT02696434",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02696434",
-      "retrievedAt": "2026-12-25T17:51:04.100Z",
+      "retrievedAt": "2026-12-26T16:53:53.369Z",
       "sourceUpdated": "2019-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19841,7 +19841,7 @@
     {
       "nctId": "NCT02873208",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02873208",
-      "retrievedAt": "2026-12-25T17:51:04.401Z",
+      "retrievedAt": "2026-12-26T16:53:53.645Z",
       "sourceUpdated": "2021-07-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -19996,7 +19996,7 @@
     {
       "nctId": "NCT03187769",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03187769",
-      "retrievedAt": "2026-12-25T17:51:04.418Z",
+      "retrievedAt": "2026-12-26T16:53:53.643Z",
       "sourceUpdated": "2023-01-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -20275,7 +20275,7 @@
     {
       "nctId": "NCT03188185",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03188185",
-      "retrievedAt": "2026-12-25T17:51:04.439Z",
+      "retrievedAt": "2026-12-26T16:53:53.644Z",
       "sourceUpdated": "2021-04-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -20485,7 +20485,7 @@
     {
       "nctId": "NCT03201757",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03201757",
-      "retrievedAt": "2026-12-25T17:51:04.741Z",
+      "retrievedAt": "2026-12-26T16:53:53.922Z",
       "sourceUpdated": "2024-09-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -20956,7 +20956,7 @@
     {
       "nctId": "NCT03345979",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03345979",
-      "retrievedAt": "2026-12-25T17:51:04.770Z",
+      "retrievedAt": "2026-12-26T16:53:53.923Z",
       "sourceUpdated": "2020-08-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21347,7 +21347,7 @@
     {
       "nctId": "NCT06586112",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06586112",
-      "retrievedAt": "2026-12-25T17:51:04.776Z",
+      "retrievedAt": "2026-12-26T16:53:53.925Z",
       "sourceUpdated": "2026-10-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21378,7 +21378,7 @@
     {
       "nctId": "NCT06588738",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06588738",
-      "retrievedAt": "2026-12-25T17:51:05.079Z",
+      "retrievedAt": "2026-12-26T16:53:54.198Z",
       "sourceUpdated": "2026-10-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21409,7 +21409,7 @@
     {
       "nctId": "NCT04516096",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04516096",
-      "retrievedAt": "2026-12-25T17:51:05.110Z",
+      "retrievedAt": "2026-12-26T16:53:54.199Z",
       "sourceUpdated": "2023-04-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21439,7 +21439,7 @@
     {
       "nctId": "NCT05619783",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05619783",
-      "retrievedAt": "2026-12-25T17:51:05.116Z",
+      "retrievedAt": "2026-12-26T16:53:54.200Z",
       "sourceUpdated": "2025-01-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21468,7 +21468,7 @@
     {
       "nctId": "NCT06122662",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06122662",
-      "retrievedAt": "2026-12-25T17:51:05.414Z",
+      "retrievedAt": "2026-12-26T16:53:54.474Z",
       "sourceUpdated": "2026-04-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21502,7 +21502,7 @@
     {
       "nctId": "NCT01357642",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01357642",
-      "retrievedAt": "2026-12-25T17:51:05.450Z",
+      "retrievedAt": "2026-12-26T16:53:54.473Z",
       "sourceUpdated": "2016-03-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21533,7 +21533,7 @@
     {
       "nctId": "NCT01460511",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01460511",
-      "retrievedAt": "2026-12-25T17:51:05.450Z",
+      "retrievedAt": "2026-12-26T16:53:54.476Z",
       "sourceUpdated": "2018-07-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21563,7 +21563,7 @@
     {
       "nctId": "NCT01476904",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01476904",
-      "retrievedAt": "2026-12-25T17:51:05.756Z",
+      "retrievedAt": "2026-12-26T16:53:54.755Z",
       "sourceUpdated": "2017-02-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21594,7 +21594,7 @@
     {
       "nctId": "NCT01737905",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01737905",
-      "retrievedAt": "2026-12-25T17:51:05.792Z",
+      "retrievedAt": "2026-12-26T16:53:54.752Z",
       "sourceUpdated": "2016-03-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -21624,7 +21624,7 @@
     {
       "nctId": "NCT05539872",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05539872",
-      "retrievedAt": "2026-12-25T17:51:05.793Z",
+      "retrievedAt": "2026-12-26T16:53:54.751Z",
       "sourceUpdated": "2026-03-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22114,7 +22114,7 @@
     {
       "nctId": "NCT07560150",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07560150",
-      "retrievedAt": "2026-12-25T17:51:06.095Z",
+      "retrievedAt": "2026-12-26T16:53:55.056Z",
       "sourceUpdated": "2026-07-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22147,7 +22147,7 @@
     {
       "nctId": "NCT01064024",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01064024",
-      "retrievedAt": "2026-12-25T17:51:06.133Z",
+      "retrievedAt": "2026-12-26T16:53:55.030Z",
       "sourceUpdated": "2013-01-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22178,7 +22178,7 @@
     {
       "nctId": "NCT01650051",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01650051",
-      "retrievedAt": "2026-12-25T17:51:06.133Z",
+      "retrievedAt": "2026-12-26T16:53:55.031Z",
       "sourceUpdated": "2014-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22208,7 +22208,7 @@
     {
       "nctId": "NCT01779947",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01779947",
-      "retrievedAt": "2026-12-25T17:51:06.432Z",
+      "retrievedAt": "2026-12-26T16:53:55.314Z",
       "sourceUpdated": "2014-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22238,7 +22238,7 @@
     {
       "nctId": "NCT02072954",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02072954",
-      "retrievedAt": "2026-12-25T17:51:06.471Z",
+      "retrievedAt": "2026-12-26T16:53:55.307Z",
       "sourceUpdated": "2014-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22269,7 +22269,7 @@
     {
       "nctId": "NCT02103322",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02103322",
-      "retrievedAt": "2026-12-25T17:51:06.467Z",
+      "retrievedAt": "2026-12-26T16:53:55.332Z",
       "sourceUpdated": "2014-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22301,7 +22301,7 @@
     {
       "nctId": "NCT02110368",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02110368",
-      "retrievedAt": "2026-12-25T17:51:06.773Z",
+      "retrievedAt": "2026-12-26T16:53:55.581Z",
       "sourceUpdated": "2014-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22332,7 +22332,7 @@
     {
       "nctId": "NCT02121002",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02121002",
-      "retrievedAt": "2026-12-25T17:51:06.813Z",
+      "retrievedAt": "2026-12-26T16:53:55.592Z",
       "sourceUpdated": "2021-06-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22388,7 +22388,7 @@
     {
       "nctId": "NCT02125253",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02125253",
-      "retrievedAt": "2026-12-25T17:51:06.808Z",
+      "retrievedAt": "2026-12-26T16:53:55.614Z",
       "sourceUpdated": "2015-11-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22419,7 +22419,7 @@
     {
       "nctId": "NCT04701164",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04701164",
-      "retrievedAt": "2026-12-25T17:51:07.123Z",
+      "retrievedAt": "2026-12-26T16:53:55.856Z",
       "sourceUpdated": "2025-05-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22449,7 +22449,7 @@
     {
       "nctId": "NCT05811247",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05811247",
-      "retrievedAt": "2026-12-25T17:51:07.158Z",
+      "retrievedAt": "2026-12-26T16:53:55.869Z",
       "sourceUpdated": "2026-11-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -22810,7 +22810,7 @@
     {
       "nctId": "NCT05813275",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05813275",
-      "retrievedAt": "2026-12-25T17:51:07.155Z",
+      "retrievedAt": "2026-12-26T16:53:55.889Z",
       "sourceUpdated": "2026-09-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -23156,7 +23156,7 @@
     {
       "nctId": "NCT03428360",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03428360",
-      "retrievedAt": "2026-12-25T17:51:07.464Z",
+      "retrievedAt": "2026-12-26T16:53:56.137Z",
       "sourceUpdated": "2021-08-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -23574,7 +23574,7 @@
     {
       "nctId": "NCT01923428",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01923428",
-      "retrievedAt": "2026-12-25T17:51:07.496Z",
+      "retrievedAt": "2026-12-26T16:53:56.145Z",
       "sourceUpdated": "2020-04-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -23736,7 +23736,7 @@
     {
       "nctId": "NCT02621892",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02621892",
-      "retrievedAt": "2026-12-25T17:51:07.500Z",
+      "retrievedAt": "2026-12-26T16:53:56.165Z",
       "sourceUpdated": "2020-04-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -23973,7 +23973,7 @@
     {
       "nctId": "NCT02675998",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02675998",
-      "retrievedAt": "2026-12-25T17:51:07.801Z",
+      "retrievedAt": "2026-12-26T16:53:56.414Z",
       "sourceUpdated": "2020-08-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -24074,7 +24074,7 @@
     {
       "nctId": "NCT02686138",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02686138",
-      "retrievedAt": "2026-12-25T17:51:07.842Z",
+      "retrievedAt": "2026-12-26T16:53:56.422Z",
       "sourceUpdated": "2020-04-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -24428,7 +24428,7 @@
     {
       "nctId": "NCT02727751",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02727751",
-      "retrievedAt": "2026-12-25T17:51:07.836Z",
+      "retrievedAt": "2026-12-26T16:53:56.441Z",
       "sourceUpdated": "2020-09-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -24518,7 +24518,7 @@
     {
       "nctId": "NCT03427125",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03427125",
-      "retrievedAt": "2026-12-25T17:51:08.149Z",
+      "retrievedAt": "2026-12-26T16:53:56.691Z",
       "sourceUpdated": "2023-06-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -24769,7 +24769,7 @@
     {
       "nctId": "NCT03824587",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03824587",
-      "retrievedAt": "2026-12-25T17:51:08.176Z",
+      "retrievedAt": "2026-12-26T16:53:56.700Z",
       "sourceUpdated": "2023-03-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -24985,7 +24985,7 @@
     {
       "nctId": "NCT05643534",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05643534",
-      "retrievedAt": "2026-12-25T17:51:08.183Z",
+      "retrievedAt": "2026-12-26T16:53:56.719Z",
       "sourceUpdated": "2026-09-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -25016,7 +25016,7 @@
     {
       "nctId": "NCT04211363",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04211363",
-      "retrievedAt": "2026-12-25T17:51:08.486Z",
+      "retrievedAt": "2026-12-26T16:53:56.970Z",
       "sourceUpdated": "2022-12-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -25306,7 +25306,7 @@
     {
       "nctId": "NCT04211389",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04211389",
-      "retrievedAt": "2026-12-25T17:51:08.523Z",
+      "retrievedAt": "2026-12-26T16:53:56.977Z",
       "sourceUpdated": "2022-12-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -25536,7 +25536,7 @@
     {
       "nctId": "NCT04286607",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04286607",
-      "retrievedAt": "2026-12-25T17:51:08.520Z",
+      "retrievedAt": "2026-12-26T16:53:56.996Z",
       "sourceUpdated": "2026-09-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -26108,7 +26108,7 @@
     {
       "nctId": "NCT04773587",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04773587",
-      "retrievedAt": "2026-12-25T17:51:08.827Z",
+      "retrievedAt": "2026-12-26T16:53:57.248Z",
       "sourceUpdated": "2024-10-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -26410,7 +26410,7 @@
     {
       "nctId": "NCT04773600",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04773600",
-      "retrievedAt": "2026-12-25T17:51:08.866Z",
+      "retrievedAt": "2026-12-26T16:53:57.254Z",
       "sourceUpdated": "2024-10-04",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -26712,7 +26712,7 @@
     {
       "nctId": "NCT04804605",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04804605",
-      "retrievedAt": "2026-12-25T17:51:08.859Z",
+      "retrievedAt": "2026-12-26T16:53:57.269Z",
       "sourceUpdated": "2025-12-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -27909,7 +27909,7 @@
     {
       "nctId": "NCT04845620",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04845620",
-      "retrievedAt": "2026-12-25T17:51:09.169Z",
+      "retrievedAt": "2026-12-26T16:53:57.524Z",
       "sourceUpdated": "2025-12-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -28109,7 +28109,7 @@
     {
       "nctId": "NCT04973228",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04973228",
-      "retrievedAt": "2026-12-25T17:51:09.194Z",
+      "retrievedAt": "2026-12-26T16:53:57.528Z",
       "sourceUpdated": "2024-03-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -28309,7 +28309,7 @@
     {
       "nctId": "NCT05028582",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05028582",
-      "retrievedAt": "2026-12-25T17:51:09.203Z",
+      "retrievedAt": "2026-12-26T16:53:57.542Z",
       "sourceUpdated": "2025-07-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -28797,7 +28797,7 @@
     {
       "nctId": "NCT05089084",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05089084",
-      "retrievedAt": "2026-12-25T17:51:09.514Z",
+      "retrievedAt": "2026-12-26T16:53:57.806Z",
       "sourceUpdated": "2026-06-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30060,7 +30060,7 @@
     {
       "nctId": "NCT06347003",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06347003",
-      "retrievedAt": "2026-12-25T17:51:09.528Z",
+      "retrievedAt": "2026-12-26T16:53:57.805Z",
       "sourceUpdated": "2026-10-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30090,7 +30090,7 @@
     {
       "nctId": "NCT06347016",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06347016",
-      "retrievedAt": "2026-12-25T17:51:09.545Z",
+      "retrievedAt": "2026-12-26T16:53:57.816Z",
       "sourceUpdated": "2026-10-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30120,7 +30120,7 @@
     {
       "nctId": "NCT06347133",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06347133",
-      "retrievedAt": "2026-12-25T17:51:09.850Z",
+      "retrievedAt": "2026-12-26T16:53:58.082Z",
       "sourceUpdated": "2026-09-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30150,7 +30150,7 @@
     {
       "nctId": "NCT00244842",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00244842",
-      "retrievedAt": "2026-12-25T17:51:09.868Z",
+      "retrievedAt": "2026-12-26T16:53:58.081Z",
       "sourceUpdated": "2023-03-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30511,7 +30511,7 @@
     {
       "nctId": "NCT00258713",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00258713",
-      "retrievedAt": "2026-12-25T17:51:09.883Z",
+      "retrievedAt": "2026-12-26T16:53:58.091Z",
       "sourceUpdated": "2008-09-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30540,7 +30540,7 @@
     {
       "nctId": "NCT00408187",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00408187",
-      "retrievedAt": "2026-12-25T17:51:10.192Z",
+      "retrievedAt": "2026-12-26T16:53:58.357Z",
       "sourceUpdated": "2009-07-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -30571,7 +30571,7 @@
     {
       "nctId": "NCT03021499",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03021499",
-      "retrievedAt": "2026-12-25T17:51:10.207Z",
+      "retrievedAt": "2026-12-26T16:53:58.359Z",
       "sourceUpdated": "2023-03-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -32210,7 +32210,7 @@
     {
       "nctId": "NCT03597464",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03597464",
-      "retrievedAt": "2026-12-25T17:51:10.224Z",
+      "retrievedAt": "2026-12-26T16:53:58.369Z",
       "sourceUpdated": "2022-12-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -33294,7 +33294,7 @@
     {
       "nctId": "NCT04147650",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04147650",
-      "retrievedAt": "2026-12-25T17:51:10.527Z",
+      "retrievedAt": "2026-12-26T16:53:58.634Z",
       "sourceUpdated": "2021-12-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -33639,7 +33639,7 @@
     {
       "nctId": "NCT05629962",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05629962",
-      "retrievedAt": "2026-12-25T17:51:10.555Z",
+      "retrievedAt": "2026-12-26T16:53:58.635Z",
       "sourceUpdated": "2025-06-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -34241,7 +34241,7 @@
     {
       "nctId": "NCT02741791",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02741791",
-      "retrievedAt": "2026-12-25T17:51:10.560Z",
+      "retrievedAt": "2026-12-26T16:53:58.644Z",
       "sourceUpdated": "2021-03-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -34271,7 +34271,7 @@
     {
       "nctId": "NCT03226522",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03226522",
-      "retrievedAt": "2026-12-25T17:51:10.868Z",
+      "retrievedAt": "2026-12-26T16:53:58.911Z",
       "sourceUpdated": "2023-09-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -34651,7 +34651,7 @@
     {
       "nctId": "NCT03896009",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03896009",
-      "retrievedAt": "2026-12-25T17:51:10.896Z",
+      "retrievedAt": "2026-12-26T16:53:58.909Z",
       "sourceUpdated": "2023-08-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -34748,7 +34748,7 @@
     {
       "nctId": "NCT04019704",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04019704",
-      "retrievedAt": "2026-12-25T17:51:10.896Z",
+      "retrievedAt": "2026-12-26T16:53:58.918Z",
       "sourceUpdated": "2022-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -34815,7 +34815,7 @@
     {
       "nctId": "NCT04039022",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04039022",
-      "retrievedAt": "2026-12-25T17:51:11.208Z",
+      "retrievedAt": "2026-12-26T16:53:59.189Z",
       "sourceUpdated": "2022-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35082,7 +35082,7 @@
     {
       "nctId": "NCT04068051",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04068051",
-      "retrievedAt": "2026-12-25T17:51:11.233Z",
+      "retrievedAt": "2026-12-26T16:53:59.211Z",
       "sourceUpdated": "2023-10-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35242,7 +35242,7 @@
     {
       "nctId": "NCT04163185",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04163185",
-      "retrievedAt": "2026-12-25T17:51:11.236Z",
+      "retrievedAt": "2026-12-26T16:53:59.196Z",
       "sourceUpdated": "2026-01-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35311,7 +35311,7 @@
     {
       "nctId": "NCT04797715",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04797715",
-      "retrievedAt": "2026-12-25T17:51:11.545Z",
+      "retrievedAt": "2026-12-26T16:53:59.468Z",
       "sourceUpdated": "2023-11-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35343,7 +35343,7 @@
     {
       "nctId": "NCT04947553",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04947553",
-      "retrievedAt": "2026-12-25T17:51:11.576Z",
+      "retrievedAt": "2026-12-26T16:53:59.471Z",
       "sourceUpdated": "2025-12-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35375,7 +35375,7 @@
     {
       "nctId": "NCT05059223",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05059223",
-      "retrievedAt": "2026-12-25T17:51:11.571Z",
+      "retrievedAt": "2026-12-26T16:53:59.484Z",
       "sourceUpdated": "2026-05-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35407,7 +35407,7 @@
     {
       "nctId": "NCT05113745",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05113745",
-      "retrievedAt": "2026-12-25T17:51:11.878Z",
+      "retrievedAt": "2026-12-26T16:53:59.746Z",
       "sourceUpdated": "2025-11-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35439,7 +35439,7 @@
     {
       "nctId": "NCT05550207",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05550207",
-      "retrievedAt": "2026-12-25T17:51:11.908Z",
+      "retrievedAt": "2026-12-26T16:53:59.745Z",
       "sourceUpdated": "2025-12-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35468,7 +35468,7 @@
     {
       "nctId": "NCT05557409",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05557409",
-      "retrievedAt": "2026-12-25T17:51:11.911Z",
+      "retrievedAt": "2026-12-26T16:53:59.761Z",
       "sourceUpdated": "2026-08-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35566,7 +35566,7 @@
     {
       "nctId": "NCT05972044",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05972044",
-      "retrievedAt": "2026-12-25T17:51:12.217Z",
+      "retrievedAt": "2026-12-26T16:54:00.024Z",
       "sourceUpdated": "2026-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35597,7 +35597,7 @@
     {
       "nctId": "NCT06360419",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06360419",
-      "retrievedAt": "2026-12-25T17:51:12.247Z",
+      "retrievedAt": "2026-12-26T16:54:00.021Z",
       "sourceUpdated": "2026-01-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -35627,7 +35627,7 @@
     {
       "nctId": "NCT00957996",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00957996",
-      "retrievedAt": "2026-12-25T17:51:12.254Z",
+      "retrievedAt": "2026-12-26T16:54:00.037Z",
       "sourceUpdated": "2015-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -36768,7 +36768,7 @@
     {
       "nctId": "NCT02303626",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02303626",
-      "retrievedAt": "2026-12-25T17:51:12.554Z",
+      "retrievedAt": "2026-12-26T16:54:00.300Z",
       "sourceUpdated": "2025-11-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -37091,7 +37091,7 @@
     {
       "nctId": "NCT02369159",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02369159",
-      "retrievedAt": "2026-12-25T17:51:12.588Z",
+      "retrievedAt": "2026-12-26T16:54:00.300Z",
       "sourceUpdated": "2021-03-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -37606,7 +37606,7 @@
     {
       "nctId": "NCT02635724",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02635724",
-      "retrievedAt": "2026-12-25T17:51:12.601Z",
+      "retrievedAt": "2026-12-26T16:54:00.311Z",
       "sourceUpdated": "2021-03-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -38039,7 +38039,7 @@
     {
       "nctId": "NCT03472040",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03472040",
-      "retrievedAt": "2026-12-25T17:51:12.901Z",
+      "retrievedAt": "2026-12-26T16:54:00.577Z",
       "sourceUpdated": "2023-06-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -39209,7 +39209,7 @@
     {
       "nctId": "NCT03485911",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03485911",
-      "retrievedAt": "2026-12-25T17:51:12.931Z",
+      "retrievedAt": "2026-12-26T16:54:00.578Z",
       "sourceUpdated": "2023-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -40210,7 +40210,7 @@
     {
       "nctId": "NCT03873116",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03873116",
-      "retrievedAt": "2026-12-25T17:51:12.944Z",
+      "retrievedAt": "2026-12-26T16:54:00.588Z",
       "sourceUpdated": "2024-07-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41003,7 +41003,7 @@
     {
       "nctId": "NCT05244304",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05244304",
-      "retrievedAt": "2026-12-25T17:51:13.243Z",
+      "retrievedAt": "2026-12-26T16:54:00.852Z",
       "sourceUpdated": "2026-07-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41033,7 +41033,7 @@
     {
       "nctId": "NCT01480479",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01480479",
-      "retrievedAt": "2026-12-25T17:51:13.273Z",
+      "retrievedAt": "2026-12-26T16:54:00.853Z",
       "sourceUpdated": "2018-01-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41068,7 +41068,7 @@
     {
       "nctId": "NCT05624268",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05624268",
-      "retrievedAt": "2026-12-25T17:51:13.281Z",
+      "retrievedAt": "2026-12-26T16:54:00.862Z",
       "sourceUpdated": "2026-08-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41097,7 +41097,7 @@
     {
       "nctId": "NCT01685684",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01685684",
-      "retrievedAt": "2026-12-25T17:51:13.584Z",
+      "retrievedAt": "2026-12-26T16:54:01.130Z",
       "sourceUpdated": "2020-10-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41896,7 +41896,7 @@
     {
       "nctId": "NCT00128479",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00128479",
-      "retrievedAt": "2026-12-25T17:51:13.616Z",
+      "retrievedAt": "2026-12-26T16:54:01.128Z",
       "sourceUpdated": "2012-02-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41929,7 +41929,7 @@
     {
       "nctId": "NCT00128505",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00128505",
-      "retrievedAt": "2026-12-25T17:51:13.617Z",
+      "retrievedAt": "2026-12-26T16:54:01.137Z",
       "sourceUpdated": "2012-02-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41959,7 +41959,7 @@
     {
       "nctId": "NCT00130676",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00130676",
-      "retrievedAt": "2026-12-25T17:51:13.922Z",
+      "retrievedAt": "2026-12-26T16:54:01.404Z",
       "sourceUpdated": "2012-02-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -41990,7 +41990,7 @@
     {
       "nctId": "NCT00146523",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00146523",
-      "retrievedAt": "2026-12-25T17:51:13.961Z",
+      "retrievedAt": "2026-12-26T16:54:01.406Z",
       "sourceUpdated": "2012-02-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -42020,7 +42020,7 @@
     {
       "nctId": "NCT00208156",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00208156",
-      "retrievedAt": "2026-12-25T17:51:13.953Z",
+      "retrievedAt": "2026-12-26T16:54:01.410Z",
       "sourceUpdated": "2012-02-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -42049,7 +42049,7 @@
     {
       "nctId": "NCT00569582",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00569582",
-      "retrievedAt": "2026-12-25T17:51:14.261Z",
+      "retrievedAt": "2026-12-26T16:54:01.682Z",
       "sourceUpdated": "2013-08-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -42328,7 +42328,7 @@
     {
       "nctId": "NCT00936741",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00936741",
-      "retrievedAt": "2026-12-25T17:51:14.290Z",
+      "retrievedAt": "2026-12-26T16:54:01.683Z",
       "sourceUpdated": "2014-04-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -42658,7 +42658,7 @@
     {
       "nctId": "NCT01371565",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01371565",
-      "retrievedAt": "2026-12-25T17:51:14.303Z",
+      "retrievedAt": "2026-12-26T16:54:01.686Z",
       "sourceUpdated": "2014-03-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -42734,7 +42734,7 @@
     {
       "nctId": "NCT03697109",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03697109",
-      "retrievedAt": "2026-12-25T17:51:14.602Z",
+      "retrievedAt": "2026-12-26T16:54:01.967Z",
       "sourceUpdated": "2025-07-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -44183,7 +44183,7 @@
     {
       "nctId": "NCT04308590",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04308590",
-      "retrievedAt": "2026-12-25T17:51:14.635Z",
+      "retrievedAt": "2026-12-26T16:54:01.959Z",
       "sourceUpdated": "2025-09-04",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -44844,7 +44844,7 @@
     {
       "nctId": "NCT02496767",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02496767",
-      "retrievedAt": "2026-12-25T17:51:14.655Z",
+      "retrievedAt": "2026-12-26T16:54:01.963Z",
       "sourceUpdated": "2020-09-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -48680,7 +48680,7 @@
     {
       "nctId": "NCT02929329",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02929329",
-      "retrievedAt": "2026-12-25T17:51:14.958Z",
+      "retrievedAt": "2026-12-26T16:54:02.555Z",
       "sourceUpdated": "2021-11-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -50019,7 +50019,7 @@
     {
       "nctId": "NCT02936635",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02936635",
-      "retrievedAt": "2026-12-25T17:51:14.977Z",
+      "retrievedAt": "2026-12-26T16:54:02.545Z",
       "sourceUpdated": "2021-06-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -51016,7 +51016,7 @@
     {
       "nctId": "NCT03759392",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03759392",
-      "retrievedAt": "2026-12-25T17:51:14.994Z",
+      "retrievedAt": "2026-12-26T16:54:02.244Z",
       "sourceUpdated": "2023-03-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -51740,7 +51740,7 @@
     {
       "nctId": "NCT05186818",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05186818",
-      "retrievedAt": "2026-12-25T17:51:15.308Z",
+      "retrievedAt": "2026-12-26T16:54:02.517Z",
       "sourceUpdated": "2026-03-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -52357,7 +52357,7 @@
     {
       "nctId": "NCT05767346",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05767346",
-      "retrievedAt": "2026-12-25T17:51:15.318Z",
+      "retrievedAt": "2026-12-26T16:54:02.794Z",
       "sourceUpdated": "2026-06-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -52810,7 +52810,7 @@
     {
       "nctId": "NCT00877656",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00877656",
-      "retrievedAt": "2026-12-25T17:51:15.329Z",
+      "retrievedAt": "2026-12-26T16:54:02.834Z",
       "sourceUpdated": "2024-03-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -52840,7 +52840,7 @@
     {
       "nctId": "NCT01158157",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01158157",
-      "retrievedAt": "2026-12-25T17:51:15.642Z",
+      "retrievedAt": "2026-12-26T16:54:02.829Z",
       "sourceUpdated": "2024-03-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -52894,7 +52894,7 @@
     {
       "nctId": "NCT01491607",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01491607",
-      "retrievedAt": "2026-12-25T17:51:15.654Z",
+      "retrievedAt": "2026-12-26T16:54:03.070Z",
       "sourceUpdated": "2024-04-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -54774,7 +54774,7 @@
     {
       "nctId": "NCT03877926",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03877926",
-      "retrievedAt": "2026-12-25T17:51:15.671Z",
+      "retrievedAt": "2026-12-26T16:54:03.106Z",
       "sourceUpdated": "2026-05-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -56647,7 +56647,7 @@
     {
       "nctId": "NCT02334423",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02334423",
-      "retrievedAt": "2026-12-25T17:51:15.980Z",
+      "retrievedAt": "2026-12-26T16:54:03.109Z",
       "sourceUpdated": "2019-03-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -56801,7 +56801,7 @@
     {
       "nctId": "NCT02334436",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02334436",
-      "retrievedAt": "2026-12-25T17:51:15.998Z",
+      "retrievedAt": "2026-12-26T16:54:03.345Z",
       "sourceUpdated": "2019-03-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -56970,7 +56970,7 @@
     {
       "nctId": "NCT02049905",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02049905",
-      "retrievedAt": "2026-12-25T17:51:16.011Z",
+      "retrievedAt": "2026-12-26T16:54:03.387Z",
       "sourceUpdated": "2024-06-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -58221,7 +58221,7 @@
     {
       "nctId": "NCT00017407",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00017407",
-      "retrievedAt": "2026-12-25T17:51:16.320Z",
+      "retrievedAt": "2026-12-26T16:54:03.385Z",
       "sourceUpdated": "2022-12-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -58252,7 +58252,7 @@
     {
       "nctId": "NCT00048113",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00048113",
-      "retrievedAt": "2026-12-25T17:51:16.338Z",
+      "retrievedAt": "2026-12-26T16:54:03.622Z",
       "sourceUpdated": "2022-12-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -58281,7 +58281,7 @@
     {
       "nctId": "NCT00048295",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00048295",
-      "retrievedAt": "2026-12-25T17:51:16.349Z",
+      "retrievedAt": "2026-12-26T16:54:03.665Z",
       "sourceUpdated": "2022-08-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -58310,7 +58310,7 @@
     {
       "nctId": "NCT01737398",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01737398",
-      "retrievedAt": "2026-12-25T17:51:16.668Z",
+      "retrievedAt": "2026-12-26T16:54:03.660Z",
       "sourceUpdated": "2019-07-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -59609,7 +59609,7 @@
     {
       "nctId": "NCT02175004",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02175004",
-      "retrievedAt": "2026-12-25T17:51:16.679Z",
+      "retrievedAt": "2026-12-26T16:54:03.903Z",
       "sourceUpdated": "2023-11-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -61726,7 +61726,7 @@
     {
       "nctId": "NCT02211209",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02211209",
-      "retrievedAt": "2026-12-25T17:51:16.691Z",
+      "retrievedAt": "2026-12-26T16:54:03.934Z",
       "sourceUpdated": "2022-04-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -62091,7 +62091,7 @@
     {
       "nctId": "NCT02300233",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02300233",
-      "retrievedAt": "2026-12-25T17:51:17.019Z",
+      "retrievedAt": "2026-12-26T16:54:03.940Z",
       "sourceUpdated": "2022-04-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -62597,7 +62597,7 @@
     {
       "nctId": "NCT04136171",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04136171",
-      "retrievedAt": "2026-12-25T17:51:17.020Z",
+      "retrievedAt": "2026-12-26T16:54:04.178Z",
       "sourceUpdated": "2026-09-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -62627,7 +62627,7 @@
     {
       "nctId": "NCT04136184",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04136184",
-      "retrievedAt": "2026-12-25T17:51:17.041Z",
+      "retrievedAt": "2026-12-26T16:54:04.211Z",
       "sourceUpdated": "2024-12-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -63940,7 +63940,7 @@
     {
       "nctId": "NCT04568434",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04568434",
-      "retrievedAt": "2026-12-25T17:51:17.357Z",
+      "retrievedAt": "2026-12-26T16:54:04.224Z",
       "sourceUpdated": "2025-03-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -64688,7 +64688,7 @@
     {
       "nctId": "NCT05079919",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05079919",
-      "retrievedAt": "2026-12-25T17:51:17.361Z",
+      "retrievedAt": "2026-12-26T16:54:04.456Z",
       "sourceUpdated": "2026-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -64718,7 +64718,7 @@
     {
       "nctId": "NCT05139810",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05139810",
-      "retrievedAt": "2026-12-25T17:51:17.381Z",
+      "retrievedAt": "2026-12-26T16:54:04.489Z",
       "sourceUpdated": "2025-03-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -64993,7 +64993,7 @@
     {
       "nctId": "NCT05552326",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05552326",
-      "retrievedAt": "2026-12-25T17:51:17.699Z",
+      "retrievedAt": "2026-12-26T16:54:04.501Z",
       "sourceUpdated": "2025-10-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -65023,7 +65023,7 @@
     {
       "nctId": "NCT05610280",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05610280",
-      "retrievedAt": "2026-12-25T17:51:17.699Z",
+      "retrievedAt": "2026-12-26T16:54:04.733Z",
       "sourceUpdated": "2026-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -65055,7 +65055,7 @@
     {
       "nctId": "NCT06910358",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06910358",
-      "retrievedAt": "2026-12-25T17:51:17.717Z",
+      "retrievedAt": "2026-12-26T16:54:04.765Z",
       "sourceUpdated": "2026-10-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -65086,7 +65086,7 @@
     {
       "nctId": "NCT00730015",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00730015",
-      "retrievedAt": "2026-12-25T17:51:18.034Z",
+      "retrievedAt": "2026-12-26T16:54:04.774Z",
       "sourceUpdated": "2013-01-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -65806,7 +65806,7 @@
     {
       "nctId": "NCT00730171",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00730171",
-      "retrievedAt": "2026-12-25T17:51:18.045Z",
+      "retrievedAt": "2026-12-26T16:54:05.015Z",
       "sourceUpdated": "2018-02-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -67462,7 +67462,7 @@
     {
       "nctId": "NCT00938717",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00938717",
-      "retrievedAt": "2026-12-25T17:51:18.064Z",
+      "retrievedAt": "2026-12-26T16:54:05.047Z",
       "sourceUpdated": "2013-11-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -67940,7 +67940,7 @@
     {
       "nctId": "NCT02291679",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02291679",
-      "retrievedAt": "2026-12-25T17:51:18.375Z",
+      "retrievedAt": "2026-12-26T16:54:05.053Z",
       "sourceUpdated": "2017-06-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -68441,7 +68441,7 @@
     {
       "nctId": "NCT03561883",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03561883",
-      "retrievedAt": "2026-12-25T17:51:18.380Z",
+      "retrievedAt": "2026-12-26T16:54:05.291Z",
       "sourceUpdated": "2021-08-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -68671,7 +68671,7 @@
     {
       "nctId": "NCT03573908",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03573908",
-      "retrievedAt": "2026-12-25T17:51:18.406Z",
+      "retrievedAt": "2026-12-26T16:54:05.326Z",
       "sourceUpdated": "2020-12-01",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -69210,7 +69210,7 @@
     {
       "nctId": "NCT00460096",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00460096",
-      "retrievedAt": "2026-12-25T17:51:18.715Z",
+      "retrievedAt": "2026-12-26T16:54:05.326Z",
       "sourceUpdated": "2007-10-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -69240,7 +69240,7 @@
     {
       "nctId": "NCT01217671",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01217671",
-      "retrievedAt": "2026-12-25T17:51:18.718Z",
+      "retrievedAt": "2026-12-26T16:54:05.572Z",
       "sourceUpdated": "2019-11-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -69271,7 +69271,7 @@
     {
       "nctId": "NCT02040090",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02040090",
-      "retrievedAt": "2026-12-25T17:51:18.739Z",
+      "retrievedAt": "2026-12-26T16:54:05.602Z",
       "sourceUpdated": "2021-09-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -69337,7 +69337,7 @@
     {
       "nctId": "NCT02912845",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02912845",
-      "retrievedAt": "2026-12-25T17:51:19.057Z",
+      "retrievedAt": "2026-12-26T16:54:05.600Z",
       "sourceUpdated": "2021-09-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -69366,7 +69366,7 @@
     {
       "nctId": "NCT04447469",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04447469",
-      "retrievedAt": "2026-12-25T17:51:19.075Z",
+      "retrievedAt": "2026-12-26T16:54:05.852Z",
       "sourceUpdated": "2025-01-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -74888,7 +74888,7 @@
     {
       "nctId": "NCT04592419",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04592419",
-      "retrievedAt": "2026-12-25T17:51:19.084Z",
+      "retrievedAt": "2026-12-26T16:54:05.881Z",
       "sourceUpdated": "2024-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -77923,7 +77923,7 @@
     {
       "nctId": "NCT04964089",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04964089",
-      "retrievedAt": "2026-12-25T17:51:19.401Z",
+      "retrievedAt": "2026-12-26T16:54:05.880Z",
       "sourceUpdated": "2024-07-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80260,7 +80260,7 @@
     {
       "nctId": "NCT06270836",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06270836",
-      "retrievedAt": "2026-12-25T17:51:19.409Z",
+      "retrievedAt": "2026-12-26T16:54:06.127Z",
       "sourceUpdated": "2026-05-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80290,7 +80290,7 @@
     {
       "nctId": "NCT04491604",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04491604",
-      "retrievedAt": "2026-12-25T17:51:19.783Z",
+      "retrievedAt": "2026-12-26T16:54:06.161Z",
       "sourceUpdated": "2023-02-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80442,7 +80442,7 @@
     {
       "nctId": "NCT04917874",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04917874",
-      "retrievedAt": "2026-12-25T17:51:19.783Z",
+      "retrievedAt": "2026-12-26T16:54:06.155Z",
       "sourceUpdated": "2024-04-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80474,7 +80474,7 @@
     {
       "nctId": "NCT00141323",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00141323",
-      "retrievedAt": "2026-12-25T17:51:19.784Z",
+      "retrievedAt": "2026-12-26T16:54:06.403Z",
       "sourceUpdated": "2011-08-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80505,7 +80505,7 @@
     {
       "nctId": "NCT00163137",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00163137",
-      "retrievedAt": "2026-12-25T17:51:20.139Z",
+      "retrievedAt": "2026-12-26T16:54:06.430Z",
       "sourceUpdated": "2011-08-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -80536,7 +80536,7 @@
     {
       "nctId": "NCT02914561",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02914561",
-      "retrievedAt": "2026-12-25T17:51:20.145Z",
+      "retrievedAt": "2026-12-26T16:54:06.441Z",
       "sourceUpdated": "2023-12-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -85949,7 +85949,7 @@
     {
       "nctId": "NCT01677910",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01677910",
-      "retrievedAt": "2026-12-25T17:51:20.141Z",
+      "retrievedAt": "2026-12-26T16:54:06.683Z",
       "sourceUpdated": "2018-02-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -88091,7 +88091,7 @@
     {
       "nctId": "NCT02026063",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02026063",
-      "retrievedAt": "2026-12-25T17:51:20.478Z",
+      "retrievedAt": "2026-12-26T16:54:06.708Z",
       "sourceUpdated": "2019-09-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -89698,7 +89698,7 @@
     {
       "nctId": "NCT02063659",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02063659",
-      "retrievedAt": "2026-12-25T17:51:20.480Z",
+      "retrievedAt": "2026-12-26T16:54:06.716Z",
       "sourceUpdated": "2018-02-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -90682,7 +90682,7 @@
     {
       "nctId": "NCT02384941",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02384941",
-      "retrievedAt": "2026-12-25T17:51:20.482Z",
+      "retrievedAt": "2026-12-26T16:54:06.958Z",
       "sourceUpdated": "2020-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -91887,7 +91887,7 @@
     {
       "nctId": "NCT02421510",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02421510",
-      "retrievedAt": "2026-12-25T17:51:20.826Z",
+      "retrievedAt": "2026-12-26T16:54:06.986Z",
       "sourceUpdated": "2020-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -93233,7 +93233,7 @@
     {
       "nctId": "NCT02531035",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02531035",
-      "retrievedAt": "2026-12-25T17:51:20.822Z",
+      "retrievedAt": "2026-12-26T16:54:06.989Z",
       "sourceUpdated": "2020-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -94112,7 +94112,7 @@
     {
       "nctId": "NCT02926937",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02926937",
-      "retrievedAt": "2026-12-25T17:51:20.820Z",
+      "retrievedAt": "2026-12-26T16:54:07.235Z",
       "sourceUpdated": "2021-06-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -94691,7 +94691,7 @@
     {
       "nctId": "NCT02926950",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02926950",
-      "retrievedAt": "2026-12-25T17:51:21.162Z",
+      "retrievedAt": "2026-12-26T16:54:07.265Z",
       "sourceUpdated": "2021-05-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -95786,7 +95786,7 @@
     {
       "nctId": "NCT03066830",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03066830",
-      "retrievedAt": "2026-12-25T17:51:21.164Z",
+      "retrievedAt": "2026-12-26T16:54:07.267Z",
       "sourceUpdated": "2021-05-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -97133,7 +97133,7 @@
     {
       "nctId": "NCT03242018",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03242018",
-      "retrievedAt": "2026-12-25T17:51:21.169Z",
+      "retrievedAt": "2026-12-26T16:54:07.521Z",
       "sourceUpdated": "2021-06-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -98951,7 +98951,7 @@
     {
       "nctId": "NCT03242252",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03242252",
-      "retrievedAt": "2026-12-25T17:51:21.508Z",
+      "retrievedAt": "2026-12-26T16:54:07.540Z",
       "sourceUpdated": "2021-06-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -100855,7 +100855,7 @@
     {
       "nctId": "NCT03285594",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03285594",
-      "retrievedAt": "2026-12-25T17:51:21.511Z",
+      "retrievedAt": "2026-12-26T16:54:07.566Z",
       "sourceUpdated": "2021-05-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -102656,7 +102656,7 @@
     {
       "nctId": "NCT03332771",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03332771",
-      "retrievedAt": "2026-12-25T17:51:21.518Z",
+      "retrievedAt": "2026-12-26T16:54:07.799Z",
       "sourceUpdated": "2021-05-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -104684,7 +104684,7 @@
     {
       "nctId": "NCT03351478",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03351478",
-      "retrievedAt": "2026-12-25T17:51:21.849Z",
+      "retrievedAt": "2026-12-26T16:54:07.818Z",
       "sourceUpdated": "2021-05-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105651,7 +105651,7 @@
     {
       "nctId": "NCT00366145",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00366145",
-      "retrievedAt": "2026-12-25T17:51:21.851Z",
+      "retrievedAt": "2026-12-26T16:54:07.842Z",
       "sourceUpdated": "2022-02-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105682,7 +105682,7 @@
     {
       "nctId": "NCT00482092",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00482092",
-      "retrievedAt": "2026-12-25T17:51:21.854Z",
+      "retrievedAt": "2026-12-26T16:54:08.074Z",
       "sourceUpdated": "2026-03-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105712,7 +105712,7 @@
     {
       "nctId": "NCT00543374",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00543374",
-      "retrievedAt": "2026-12-25T17:51:22.191Z",
+      "retrievedAt": "2026-12-26T16:54:08.091Z",
       "sourceUpdated": "2026-03-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105742,7 +105742,7 @@
     {
       "nctId": "NCT00562497",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00562497",
-      "retrievedAt": "2026-12-25T17:51:22.192Z",
+      "retrievedAt": "2026-12-26T16:54:08.119Z",
       "sourceUpdated": "2022-01-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105773,7 +105773,7 @@
     {
       "nctId": "NCT01233960",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01233960",
-      "retrievedAt": "2026-12-25T17:51:22.194Z",
+      "retrievedAt": "2026-12-26T16:54:08.350Z",
       "sourceUpdated": "2026-03-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105802,7 +105802,7 @@
     {
       "nctId": "NCT01854567",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01854567",
-      "retrievedAt": "2026-12-25T17:51:22.525Z",
+      "retrievedAt": "2026-12-26T16:54:08.366Z",
       "sourceUpdated": "2020-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -105835,7 +105835,7 @@
     {
       "nctId": "NCT02032004",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02032004",
-      "retrievedAt": "2026-12-25T17:51:22.533Z",
+      "retrievedAt": "2026-12-26T16:54:08.408Z",
       "sourceUpdated": "2026-03-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -107086,7 +107086,7 @@
     {
       "nctId": "NCT02336230",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02336230",
-      "retrievedAt": "2026-12-25T17:51:22.559Z",
+      "retrievedAt": "2026-12-26T16:54:08.631Z",
       "sourceUpdated": "2022-03-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -107874,7 +107874,7 @@
     {
       "nctId": "NCT02412735",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02412735",
-      "retrievedAt": "2026-12-25T17:51:22.865Z",
+      "retrievedAt": "2026-12-26T16:54:08.642Z",
       "sourceUpdated": "2022-10-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -108990,7 +108990,7 @@
     {
       "nctId": "NCT02652130",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02652130",
-      "retrievedAt": "2026-12-25T17:51:22.866Z",
+      "retrievedAt": "2026-12-26T16:54:08.684Z",
       "sourceUpdated": "2022-03-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -109302,7 +109302,7 @@
     {
       "nctId": "NCT00007020",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00007020",
-      "retrievedAt": "2026-12-25T17:51:22.900Z",
+      "retrievedAt": "2026-12-26T16:54:08.911Z",
       "sourceUpdated": "2023-10-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -109892,7 +109892,7 @@
     {
       "nctId": "NCT01115582",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01115582",
-      "retrievedAt": "2026-12-25T17:51:23.201Z",
+      "retrievedAt": "2026-12-26T16:54:08.918Z",
       "sourceUpdated": "2023-10-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -110163,7 +110163,7 @@
     {
       "nctId": "NCT01438411",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01438411",
-      "retrievedAt": "2026-12-25T17:51:23.213Z",
+      "retrievedAt": "2026-12-26T16:54:08.958Z",
       "sourceUpdated": "2023-10-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -110790,7 +110790,7 @@
     {
       "nctId": "NCT03905330",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03905330",
-      "retrievedAt": "2026-12-25T17:51:23.237Z",
+      "retrievedAt": "2026-12-26T16:54:09.187Z",
       "sourceUpdated": "2023-12-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -111125,7 +111125,7 @@
     {
       "nctId": "NCT04185363",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04185363",
-      "retrievedAt": "2026-12-25T17:51:23.546Z",
+      "retrievedAt": "2026-12-26T16:54:09.195Z",
       "sourceUpdated": "2026-06-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -111889,7 +111889,7 @@
     {
       "nctId": "NCT04270682",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04270682",
-      "retrievedAt": "2026-12-25T17:51:23.554Z",
+      "retrievedAt": "2026-12-26T16:54:09.234Z",
       "sourceUpdated": "2024-10-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -112101,7 +112101,7 @@
     {
       "nctId": "NCT06411379",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06411379",
-      "retrievedAt": "2026-12-25T17:51:23.573Z",
+      "retrievedAt": "2026-12-26T16:54:09.502Z",
       "sourceUpdated": "2026-06-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -112131,7 +112131,7 @@
     {
       "nctId": "NCT06411899",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06411899",
-      "retrievedAt": "2026-12-25T17:51:23.887Z",
+      "retrievedAt": "2026-12-26T16:54:09.469Z",
       "sourceUpdated": "2026-08-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -112161,7 +112161,7 @@
     {
       "nctId": "NCT06153693",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06153693",
-      "retrievedAt": "2026-12-25T17:51:23.888Z",
+      "retrievedAt": "2026-12-26T16:54:09.509Z",
       "sourceUpdated": "2026-05-01",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -112192,7 +112192,7 @@
     {
       "nctId": "NCT00308308",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00308308",
-      "retrievedAt": "2026-12-25T17:51:23.910Z",
+      "retrievedAt": "2026-12-26T16:54:09.794Z",
       "sourceUpdated": "2014-10-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -113082,7 +113082,7 @@
     {
       "nctId": "NCT00308737",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00308737",
-      "retrievedAt": "2026-12-25T17:51:24.237Z",
+      "retrievedAt": "2026-12-26T16:54:09.779Z",
       "sourceUpdated": "2014-10-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -114984,7 +114984,7 @@
     {
       "nctId": "NCT00309244",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00309244",
-      "retrievedAt": "2026-12-25T17:51:24.240Z",
+      "retrievedAt": "2026-12-26T16:54:09.784Z",
       "sourceUpdated": "2014-10-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -116369,7 +116369,7 @@
     {
       "nctId": "NCT00332488",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00332488",
-      "retrievedAt": "2026-12-25T17:51:24.248Z",
+      "retrievedAt": "2026-12-26T16:54:10.072Z",
       "sourceUpdated": "2014-10-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -117045,7 +117045,7 @@
     {
       "nctId": "NCT00539890",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00539890",
-      "retrievedAt": "2026-12-25T17:51:24.570Z",
+      "retrievedAt": "2026-12-26T16:54:10.061Z",
       "sourceUpdated": "2009-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -117074,7 +117074,7 @@
     {
       "nctId": "NCT01445951",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01445951",
-      "retrievedAt": "2026-12-25T17:51:24.581Z",
+      "retrievedAt": "2026-12-26T16:54:10.071Z",
       "sourceUpdated": "2014-10-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -117792,7 +117792,7 @@
     {
       "nctId": "NCT01451398",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01451398",
-      "retrievedAt": "2026-12-25T17:51:24.588Z",
+      "retrievedAt": "2026-12-26T16:54:10.338Z",
       "sourceUpdated": "2014-10-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -118436,7 +118436,7 @@
     {
       "nctId": "NCT04974528",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04974528",
-      "retrievedAt": "2026-12-25T17:51:24.910Z",
+      "retrievedAt": "2026-12-26T16:54:10.347Z",
       "sourceUpdated": "2025-05-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -118468,7 +118468,7 @@
     {
       "nctId": "NCT01492101",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01492101",
-      "retrievedAt": "2026-12-25T17:51:24.937Z",
+      "retrievedAt": "2026-12-26T16:54:10.348Z",
       "sourceUpdated": "2021-06-01",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -120644,7 +120644,7 @@
     {
       "nctId": "NCT02362672",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02362672",
-      "retrievedAt": "2026-12-25T17:51:24.937Z",
+      "retrievedAt": "2026-12-26T16:54:10.619Z",
       "sourceUpdated": "2020-09-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -121302,7 +121302,7 @@
     {
       "nctId": "NCT02367820",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02367820",
-      "retrievedAt": "2026-12-25T17:51:25.257Z",
+      "retrievedAt": "2026-12-26T16:54:10.621Z",
       "sourceUpdated": "2021-06-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -122752,7 +122752,7 @@
     {
       "nctId": "NCT02915744",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02915744",
-      "retrievedAt": "2026-12-25T17:51:25.275Z",
+      "retrievedAt": "2026-12-26T16:54:10.626Z",
       "sourceUpdated": "2023-04-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -124245,7 +124245,7 @@
     {
       "nctId": "NCT02608502",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02608502",
-      "retrievedAt": "2026-12-25T17:51:25.273Z",
+      "retrievedAt": "2026-12-26T16:54:10.898Z",
       "sourceUpdated": "2022-07-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -124275,7 +124275,7 @@
     {
       "nctId": "NCT02624947",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02624947",
-      "retrievedAt": "2026-12-25T17:51:25.621Z",
+      "retrievedAt": "2026-12-26T16:54:10.902Z",
       "sourceUpdated": "2025-05-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -127354,7 +127354,7 @@
     {
       "nctId": "NCT04120194",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04120194",
-      "retrievedAt": "2026-12-25T17:51:25.616Z",
+      "retrievedAt": "2026-12-26T16:54:10.898Z",
       "sourceUpdated": "2023-05-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129208,7 +129208,7 @@
     {
       "nctId": "NCT04583995",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04583995",
-      "retrievedAt": "2026-12-25T17:51:25.618Z",
+      "retrievedAt": "2026-12-26T16:54:11.176Z",
       "sourceUpdated": "2025-05-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129240,7 +129240,7 @@
     {
       "nctId": "NCT04611802",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04611802",
-      "retrievedAt": "2026-12-25T17:51:25.953Z",
+      "retrievedAt": "2026-12-26T16:54:11.173Z",
       "sourceUpdated": "2023-12-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129275,7 +129275,7 @@
     {
       "nctId": "NCT05372588",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05372588",
-      "retrievedAt": "2026-12-25T17:51:25.957Z",
+      "retrievedAt": "2026-12-26T16:54:11.175Z",
       "sourceUpdated": "2024-04-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129309,7 +129309,7 @@
     {
       "nctId": "NCT05463068",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05463068",
-      "retrievedAt": "2026-12-25T17:51:25.962Z",
+      "retrievedAt": "2026-12-26T16:54:11.450Z",
       "sourceUpdated": "2026-04-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129703,7 +129703,7 @@
     {
       "nctId": "NCT05468736",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05468736",
-      "retrievedAt": "2026-12-25T17:51:26.297Z",
+      "retrievedAt": "2026-12-26T16:54:11.452Z",
       "sourceUpdated": "2026-05-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -129734,7 +129734,7 @@
     {
       "nctId": "NCT05875701",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05875701",
-      "retrievedAt": "2026-12-25T17:51:26.294Z",
+      "retrievedAt": "2026-12-26T16:54:11.451Z",
       "sourceUpdated": "2025-06-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -130289,7 +130289,7 @@
     {
       "nctId": "NCT05925127",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05925127",
-      "retrievedAt": "2026-12-25T17:51:26.296Z",
+      "retrievedAt": "2026-12-26T16:54:11.731Z",
       "sourceUpdated": "2024-12-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -130325,7 +130325,7 @@
     {
       "nctId": "NCT05973006",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05973006",
-      "retrievedAt": "2026-12-25T17:51:26.635Z",
+      "retrievedAt": "2026-12-26T16:54:11.731Z",
       "sourceUpdated": "2025-07-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -130938,7 +130938,7 @@
     {
       "nctId": "NCT05975060",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05975060",
-      "retrievedAt": "2026-12-25T17:51:26.635Z",
+      "retrievedAt": "2026-12-26T16:54:11.730Z",
       "sourceUpdated": "2024-05-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -130969,7 +130969,7 @@
     {
       "nctId": "NCT06291857",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06291857",
-      "retrievedAt": "2026-12-25T17:51:26.637Z",
+      "retrievedAt": "2026-12-26T16:54:12.005Z",
       "sourceUpdated": "2026-06-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131001,7 +131001,7 @@
     {
       "nctId": "NCT06409663",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06409663",
-      "retrievedAt": "2026-12-25T17:51:26.981Z",
+      "retrievedAt": "2026-12-26T16:54:12.009Z",
       "sourceUpdated": "2026-12-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131324,7 +131324,7 @@
     {
       "nctId": "NCT01498224",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01498224",
-      "retrievedAt": "2026-12-25T17:51:26.976Z",
+      "retrievedAt": "2026-12-26T16:54:12.006Z",
       "sourceUpdated": "2016-12-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131354,7 +131354,7 @@
     {
       "nctId": "NCT02034019",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02034019",
-      "retrievedAt": "2026-12-25T17:51:26.981Z",
+      "retrievedAt": "2026-12-26T16:54:12.281Z",
       "sourceUpdated": "2020-01-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131439,7 +131439,7 @@
     {
       "nctId": "NCT02089113",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02089113",
-      "retrievedAt": "2026-12-25T17:51:27.316Z",
+      "retrievedAt": "2026-12-26T16:54:12.281Z",
       "sourceUpdated": "2019-09-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131525,7 +131525,7 @@
     {
       "nctId": "NCT02445326",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02445326",
-      "retrievedAt": "2026-12-25T17:51:27.326Z",
+      "retrievedAt": "2026-12-26T16:54:12.284Z",
       "sourceUpdated": "2018-03-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131670,7 +131670,7 @@
     {
       "nctId": "NCT02736175",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02736175",
-      "retrievedAt": "2026-12-25T17:51:27.315Z",
+      "retrievedAt": "2026-12-26T16:54:12.561Z",
       "sourceUpdated": "2017-11-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -131816,7 +131816,7 @@
     {
       "nctId": "NCT02914509",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02914509",
-      "retrievedAt": "2026-12-25T17:51:27.653Z",
+      "retrievedAt": "2026-12-26T16:54:12.562Z",
       "sourceUpdated": "2021-10-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132121,7 +132121,7 @@
     {
       "nctId": "NCT02988882",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02988882",
-      "retrievedAt": "2026-12-25T17:51:27.655Z",
+      "retrievedAt": "2026-12-26T16:54:12.560Z",
       "sourceUpdated": "2020-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132209,7 +132209,7 @@
     {
       "nctId": "NCT04050865",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04050865",
-      "retrievedAt": "2026-12-25T17:51:27.660Z",
+      "retrievedAt": "2026-12-26T16:54:12.838Z",
       "sourceUpdated": "2021-10-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132297,7 +132297,7 @@
     {
       "nctId": "NCT04061044",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04061044",
-      "retrievedAt": "2026-12-25T17:51:27.986Z",
+      "retrievedAt": "2026-12-26T16:54:12.833Z",
       "sourceUpdated": "2023-06-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132326,7 +132326,7 @@
     {
       "nctId": "NCT04539548",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04539548",
-      "retrievedAt": "2026-12-25T17:51:27.995Z",
+      "retrievedAt": "2026-12-26T16:54:12.835Z",
       "sourceUpdated": "2024-04-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132356,7 +132356,7 @@
     {
       "nctId": "NCT00226759",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00226759",
-      "retrievedAt": "2026-12-25T17:51:27.995Z",
+      "retrievedAt": "2026-12-26T16:54:13.108Z",
       "sourceUpdated": "2012-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132386,7 +132386,7 @@
     {
       "nctId": "NCT00226772",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00226772",
-      "retrievedAt": "2026-12-25T17:51:28.326Z",
+      "retrievedAt": "2026-12-26T16:54:13.110Z",
       "sourceUpdated": "2012-10-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132416,7 +132416,7 @@
     {
       "nctId": "NCT00245271",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00245271",
-      "retrievedAt": "2026-12-25T17:51:28.328Z",
+      "retrievedAt": "2026-12-26T16:54:13.111Z",
       "sourceUpdated": "2011-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132446,7 +132446,7 @@
     {
       "nctId": "NCT00624845",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00624845",
-      "retrievedAt": "2026-12-25T17:51:28.330Z",
+      "retrievedAt": "2026-12-26T16:54:13.387Z",
       "sourceUpdated": "2011-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132477,7 +132477,7 @@
     {
       "nctId": "NCT01406561",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01406561",
-      "retrievedAt": "2026-12-25T17:51:28.667Z",
+      "retrievedAt": "2026-12-26T16:54:13.385Z",
       "sourceUpdated": "2018-10-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132507,7 +132507,7 @@
     {
       "nctId": "NCT01454063",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01454063",
-      "retrievedAt": "2026-12-25T17:51:28.668Z",
+      "retrievedAt": "2026-12-26T16:54:13.386Z",
       "sourceUpdated": "2014-08-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -132748,7 +132748,7 @@
     {
       "nctId": "NCT01579565",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01579565",
-      "retrievedAt": "2026-12-25T17:51:28.670Z",
+      "retrievedAt": "2026-12-26T16:54:13.663Z",
       "sourceUpdated": "2017-06-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -133154,7 +133154,7 @@
     {
       "nctId": "NCT02132312",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02132312",
-      "retrievedAt": "2026-12-25T17:51:29.011Z",
+      "retrievedAt": "2026-12-26T16:54:13.663Z",
       "sourceUpdated": "2021-07-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -133274,7 +133274,7 @@
     {
       "nctId": "NCT01219855",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01219855",
-      "retrievedAt": "2026-12-25T17:51:29.031Z",
+      "retrievedAt": "2026-12-26T16:54:13.664Z",
       "sourceUpdated": "2016-08-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -133692,7 +133692,7 @@
     {
       "nctId": "NCT02282813",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02282813",
-      "retrievedAt": "2026-12-25T17:51:29.011Z",
+      "retrievedAt": "2026-12-26T16:54:13.940Z",
       "sourceUpdated": "2016-09-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -135285,7 +135285,7 @@
     {
       "nctId": "NCT02968004",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02968004",
-      "retrievedAt": "2026-12-25T17:51:29.348Z",
+      "retrievedAt": "2026-12-26T16:54:13.940Z",
       "sourceUpdated": "2025-07-20",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -136047,7 +136047,7 @@
     {
       "nctId": "NCT03874013",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03874013",
-      "retrievedAt": "2026-12-25T17:51:29.353Z",
+      "retrievedAt": "2026-12-26T16:54:13.941Z",
       "sourceUpdated": "2021-08-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -136335,7 +136335,7 @@
     {
       "nctId": "NCT04106557",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04106557",
-      "retrievedAt": "2026-12-25T17:51:29.371Z",
+      "retrievedAt": "2026-12-26T16:54:14.216Z",
       "sourceUpdated": "2024-01-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -136466,7 +136466,7 @@
     {
       "nctId": "NCT00878709",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00878709",
-      "retrievedAt": "2026-12-25T17:51:29.686Z",
+      "retrievedAt": "2026-12-26T16:54:14.223Z",
       "sourceUpdated": "2021-06-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -138062,7 +138062,7 @@
     {
       "nctId": "NCT01808573",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01808573",
-      "retrievedAt": "2026-12-25T17:51:29.703Z",
+      "retrievedAt": "2026-12-26T16:54:14.220Z",
       "sourceUpdated": "2021-06-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -139439,7 +139439,7 @@
     {
       "nctId": "NCT07284654",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07284654",
-      "retrievedAt": "2026-12-25T17:51:29.712Z",
+      "retrievedAt": "2026-12-26T16:54:14.494Z",
       "sourceUpdated": "2026-10-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -139470,7 +139470,7 @@
     {
       "nctId": "NCT04124926",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04124926",
-      "retrievedAt": "2026-12-25T17:51:30.034Z",
+      "retrievedAt": "2026-12-26T16:54:14.497Z",
       "sourceUpdated": "2022-07-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -140739,7 +140739,7 @@
     {
       "nctId": "NCT04167670",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04167670",
-      "retrievedAt": "2026-12-25T17:51:30.046Z",
+      "retrievedAt": "2026-12-26T16:54:14.503Z",
       "sourceUpdated": "2022-04-05",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -141126,7 +141126,7 @@
     {
       "nctId": "NCT05195528",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05195528",
-      "retrievedAt": "2026-12-25T17:51:30.053Z",
+      "retrievedAt": "2026-12-26T16:54:14.773Z",
       "sourceUpdated": "2023-12-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -141888,7 +141888,7 @@
     {
       "nctId": "NCT04832425",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04832425",
-      "retrievedAt": "2026-12-25T17:51:30.373Z",
+      "retrievedAt": "2026-12-26T16:54:14.772Z",
       "sourceUpdated": "2022-07-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -141919,7 +141919,7 @@
     {
       "nctId": "NCT06999902",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06999902",
-      "retrievedAt": "2026-12-25T17:51:30.385Z",
+      "retrievedAt": "2026-12-26T16:54:14.776Z",
       "sourceUpdated": "2026-08-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -141950,7 +141950,7 @@
     {
       "nctId": "NCT00803205",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00803205",
-      "retrievedAt": "2026-12-25T17:51:30.400Z",
+      "retrievedAt": "2026-12-26T16:54:15.049Z",
       "sourceUpdated": "2020-05-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -143163,7 +143163,7 @@
     {
       "nctId": "NCT01140451",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01140451",
-      "retrievedAt": "2026-12-25T17:51:30.719Z",
+      "retrievedAt": "2026-12-26T16:54:15.051Z",
       "sourceUpdated": "2020-10-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -145261,7 +145261,7 @@
     {
       "nctId": "NCT01557400",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01557400",
-      "retrievedAt": "2026-12-25T17:51:30.727Z",
+      "retrievedAt": "2026-12-26T16:54:15.054Z",
       "sourceUpdated": "2020-11-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -145773,7 +145773,7 @@
     {
       "nctId": "NCT01826487",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01826487",
-      "retrievedAt": "2026-12-25T17:51:30.742Z",
+      "retrievedAt": "2026-12-26T16:54:15.329Z",
       "sourceUpdated": "2020-08-04",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -146678,7 +146678,7 @@
     {
       "nctId": "NCT02139306",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02139306",
-      "retrievedAt": "2026-12-25T17:51:31.053Z",
+      "retrievedAt": "2026-12-26T16:54:15.329Z",
       "sourceUpdated": "2020-05-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -147626,7 +147626,7 @@
     {
       "nctId": "NCT03179631",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03179631",
-      "retrievedAt": "2026-12-25T17:51:31.074Z",
+      "retrievedAt": "2026-12-26T16:54:15.331Z",
       "sourceUpdated": "2026-03-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -149073,7 +149073,7 @@
     {
       "nctId": "NCT04577352",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04577352",
-      "retrievedAt": "2026-12-25T17:51:31.079Z",
+      "retrievedAt": "2026-12-26T16:54:15.606Z",
       "sourceUpdated": "2026-04-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -149975,7 +149975,7 @@
     {
       "nctId": "NCT05099640",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05099640",
-      "retrievedAt": "2026-12-25T17:51:31.396Z",
+      "retrievedAt": "2026-12-26T16:54:15.608Z",
       "sourceUpdated": "2024-01-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -150548,7 +150548,7 @@
     {
       "nctId": "NCT05166161",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05166161",
-      "retrievedAt": "2026-12-25T17:51:31.413Z",
+      "retrievedAt": "2026-12-26T16:54:15.610Z",
       "sourceUpdated": "2026-09-09",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -150577,7 +150577,7 @@
     {
       "nctId": "NCT05218655",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05218655",
-      "retrievedAt": "2026-12-25T17:51:31.412Z",
+      "retrievedAt": "2026-12-26T16:54:15.884Z",
       "sourceUpdated": "2025-12-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151242,7 +151242,7 @@
     {
       "nctId": "NCT03920228",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03920228",
-      "retrievedAt": "2026-12-25T17:51:31.736Z",
+      "retrievedAt": "2026-12-26T16:54:15.882Z",
       "sourceUpdated": "2024-08-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151273,7 +151273,7 @@
     {
       "nctId": "NCT04520750",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04520750",
-      "retrievedAt": "2026-12-25T17:51:31.755Z",
+      "retrievedAt": "2026-12-26T16:54:15.884Z",
       "sourceUpdated": "2024-08-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151302,7 +151302,7 @@
     {
       "nctId": "NCT05180708",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05180708",
-      "retrievedAt": "2026-12-25T17:51:31.753Z",
+      "retrievedAt": "2026-12-26T16:54:16.158Z",
       "sourceUpdated": "2024-08-29",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151332,7 +151332,7 @@
     {
       "nctId": "NCT02230566",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02230566",
-      "retrievedAt": "2026-12-25T17:51:32.083Z",
+      "retrievedAt": "2026-12-26T16:54:16.169Z",
       "sourceUpdated": "2020-07-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151591,7 +151591,7 @@
     {
       "nctId": "NCT02377921",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02377921",
-      "retrievedAt": "2026-12-25T17:51:32.094Z",
+      "retrievedAt": "2026-12-26T16:54:16.164Z",
       "sourceUpdated": "2019-06-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -151843,7 +151843,7 @@
     {
       "nctId": "NCT02432144",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02432144",
-      "retrievedAt": "2026-12-25T17:51:32.099Z",
+      "retrievedAt": "2026-12-26T16:54:16.434Z",
       "sourceUpdated": "2020-07-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -152071,7 +152071,7 @@
     {
       "nctId": "NCT05139316",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05139316",
-      "retrievedAt": "2026-12-25T17:51:32.428Z",
+      "retrievedAt": "2026-12-26T16:54:16.439Z",
       "sourceUpdated": "2026-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -153696,7 +153696,7 @@
     {
       "nctId": "NCT05568095",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05568095",
-      "retrievedAt": "2026-12-25T17:51:32.434Z",
+      "retrievedAt": "2026-12-26T16:54:16.445Z",
       "sourceUpdated": "2026-09-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -153731,7 +153731,7 @@
     {
       "nctId": "NCT02076399",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02076399",
-      "retrievedAt": "2026-12-25T17:51:32.433Z",
+      "retrievedAt": "2026-12-26T16:54:16.708Z",
       "sourceUpdated": "2019-02-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -154122,7 +154122,7 @@
     {
       "nctId": "NCT02076412",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02076412",
-      "retrievedAt": "2026-12-25T17:51:32.766Z",
+      "retrievedAt": "2026-12-26T16:54:16.715Z",
       "sourceUpdated": "2019-01-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -154468,7 +154468,7 @@
     {
       "nctId": "NCT02077192",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02077192",
-      "retrievedAt": "2026-12-25T17:51:32.767Z",
+      "retrievedAt": "2026-12-26T16:54:16.727Z",
       "sourceUpdated": "2023-12-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -154970,7 +154970,7 @@
     {
       "nctId": "NCT03764618",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03764618",
-      "retrievedAt": "2026-12-25T17:51:32.772Z",
+      "retrievedAt": "2026-12-26T16:54:16.991Z",
       "sourceUpdated": "2023-05-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -155582,7 +155582,7 @@
     {
       "nctId": "NCT04629703",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04629703",
-      "retrievedAt": "2026-12-25T17:51:33.109Z",
+      "retrievedAt": "2026-12-26T16:54:16.989Z",
       "sourceUpdated": "2026-12-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -156413,7 +156413,7 @@
     {
       "nctId": "NCT04688164",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04688164",
-      "retrievedAt": "2026-12-25T17:51:33.108Z",
+      "retrievedAt": "2026-12-26T16:54:17.004Z",
       "sourceUpdated": "2024-08-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -156533,7 +156533,7 @@
     {
       "nctId": "NCT04855760",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04855760",
-      "retrievedAt": "2026-12-25T17:51:33.109Z",
+      "retrievedAt": "2026-12-26T16:54:17.266Z",
       "sourceUpdated": "2025-02-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -156871,7 +156871,7 @@
     {
       "nctId": "NCT05081167",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05081167",
-      "retrievedAt": "2026-12-25T17:51:33.444Z",
+      "retrievedAt": "2026-12-26T16:54:17.267Z",
       "sourceUpdated": "2024-03-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -156960,7 +156960,7 @@
     {
       "nctId": "NCT02896192",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02896192",
-      "retrievedAt": "2026-12-25T17:51:33.455Z",
+      "retrievedAt": "2026-12-26T16:54:17.280Z",
       "sourceUpdated": "2023-09-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -157242,7 +157242,7 @@
     {
       "nctId": "NCT03287960",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03287960",
-      "retrievedAt": "2026-12-25T17:51:33.447Z",
+      "retrievedAt": "2026-12-26T16:54:17.543Z",
       "sourceUpdated": "2023-05-23",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -157475,7 +157475,7 @@
     {
       "nctId": "NCT03651765",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03651765",
-      "retrievedAt": "2026-12-25T17:51:33.785Z",
+      "retrievedAt": "2026-12-26T16:54:17.541Z",
       "sourceUpdated": "2025-05-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -157851,7 +157851,7 @@
     {
       "nctId": "NCT03746522",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03746522",
-      "retrievedAt": "2026-12-25T17:51:33.795Z",
+      "retrievedAt": "2026-12-26T16:54:17.556Z",
       "sourceUpdated": "2023-12-01",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -158021,7 +158021,7 @@
     {
       "nctId": "NCT04966741",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04966741",
-      "retrievedAt": "2026-12-25T17:51:33.796Z",
+      "retrievedAt": "2026-12-26T16:54:17.817Z",
       "sourceUpdated": "2024-11-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -158706,7 +158706,7 @@
     {
       "nctId": "NCT05093634",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05093634",
-      "retrievedAt": "2026-12-25T17:51:34.152Z",
+      "retrievedAt": "2026-12-26T16:54:17.825Z",
       "sourceUpdated": "2026-11-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -161806,7 +161806,7 @@
     {
       "nctId": "NCT05194124",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05194124",
-      "retrievedAt": "2026-12-25T17:51:34.134Z",
+      "retrievedAt": "2026-12-26T16:54:17.836Z",
       "sourceUpdated": "2024-11-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -163238,7 +163238,7 @@
     {
       "nctId": "NCT06596135",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06596135",
-      "retrievedAt": "2026-12-25T17:51:34.131Z",
+      "retrievedAt": "2026-12-26T16:54:18.093Z",
       "sourceUpdated": "2026-07-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -163267,7 +163267,7 @@
     {
       "nctId": "NCT02255552",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02255552",
-      "retrievedAt": "2026-12-25T17:51:34.475Z",
+      "retrievedAt": "2026-12-26T16:54:18.099Z",
       "sourceUpdated": "2021-01-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -163692,7 +163692,7 @@
     {
       "nctId": "NCT02500381",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02500381",
-      "retrievedAt": "2026-12-25T17:51:34.478Z",
+      "retrievedAt": "2026-12-26T16:54:18.110Z",
       "sourceUpdated": "2025-11-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -163723,7 +163723,7 @@
     {
       "nctId": "NCT05096221",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05096221",
-      "retrievedAt": "2026-12-25T17:51:34.500Z",
+      "retrievedAt": "2026-12-26T16:54:18.371Z",
       "sourceUpdated": "2025-07-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -164844,7 +164844,7 @@
     {
       "nctId": "NCT00772603",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00772603",
-      "retrievedAt": "2026-12-25T17:51:34.809Z",
+      "retrievedAt": "2026-12-26T16:54:18.375Z",
       "sourceUpdated": "2014-02-11",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -165518,7 +165518,7 @@
     {
       "nctId": "NCT00908349",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00908349",
-      "retrievedAt": "2026-12-25T17:51:34.818Z",
+      "retrievedAt": "2026-12-26T16:54:18.387Z",
       "sourceUpdated": "2017-05-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -165713,7 +165713,7 @@
     {
       "nctId": "NCT02477618",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02477618",
-      "retrievedAt": "2026-12-25T17:51:34.839Z",
+      "retrievedAt": "2026-12-26T16:54:18.647Z",
       "sourceUpdated": "2025-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -167027,7 +167027,7 @@
     {
       "nctId": "NCT02618408",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02618408",
-      "retrievedAt": "2026-12-25T17:51:35.152Z",
+      "retrievedAt": "2026-12-26T16:54:18.651Z",
       "sourceUpdated": "2024-01-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -167464,7 +167464,7 @@
     {
       "nctId": "NCT02618434",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02618434",
-      "retrievedAt": "2026-12-25T17:51:35.162Z",
+      "retrievedAt": "2026-12-26T16:54:18.663Z",
       "sourceUpdated": "2024-03-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -167890,7 +167890,7 @@
     {
       "nctId": "NCT02942004",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02942004",
-      "retrievedAt": "2026-12-25T17:51:35.185Z",
+      "retrievedAt": "2026-12-26T16:54:18.927Z",
       "sourceUpdated": "2025-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -168967,7 +168967,7 @@
     {
       "nctId": "NCT02942017",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02942017",
-      "retrievedAt": "2026-12-25T17:51:35.507Z",
+      "retrievedAt": "2026-12-26T16:54:18.929Z",
       "sourceUpdated": "2025-09-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -169733,7 +169733,7 @@
     {
       "nctId": "NCT03247517",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03247517",
-      "retrievedAt": "2026-12-25T17:51:35.503Z",
+      "retrievedAt": "2026-12-26T16:54:18.939Z",
       "sourceUpdated": "2021-06-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -170113,7 +170113,7 @@
     {
       "nctId": "NCT03247530",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03247530",
-      "retrievedAt": "2026-12-25T17:51:35.521Z",
+      "retrievedAt": "2026-12-26T16:54:19.202Z",
       "sourceUpdated": "2021-07-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -170513,7 +170513,7 @@
     {
       "nctId": "NCT03247543",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03247543",
-      "retrievedAt": "2026-12-25T17:51:35.847Z",
+      "retrievedAt": "2026-12-26T16:54:19.206Z",
       "sourceUpdated": "2021-07-08",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -170943,7 +170943,7 @@
     {
       "nctId": "NCT03247556",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03247556",
-      "retrievedAt": "2026-12-25T17:51:35.849Z",
+      "retrievedAt": "2026-12-26T16:54:19.213Z",
       "sourceUpdated": "2021-07-02",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -171338,7 +171338,7 @@
     {
       "nctId": "NCT03665038",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03665038",
-      "retrievedAt": "2026-12-25T17:51:35.860Z",
+      "retrievedAt": "2026-12-26T16:54:20.008Z",
       "sourceUpdated": "2025-09-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -171605,7 +171605,7 @@
     {
       "nctId": "NCT04016779",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04016779",
-      "retrievedAt": "2026-12-25T17:51:36.187Z",
+      "retrievedAt": "2026-12-26T16:54:19.482Z",
       "sourceUpdated": "2022-07-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -172086,7 +172086,7 @@
     {
       "nctId": "NCT04143217",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04143217",
-      "retrievedAt": "2026-12-25T17:51:36.194Z",
+      "retrievedAt": "2026-12-26T16:54:19.501Z",
       "sourceUpdated": "2024-02-13",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174434,7 +174434,7 @@
     {
       "nctId": "NCT01507857",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01507857",
-      "retrievedAt": "2026-12-25T17:51:36.196Z",
+      "retrievedAt": "2026-12-26T16:54:19.757Z",
       "sourceUpdated": "2013-11-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174464,7 +174464,7 @@
     {
       "nctId": "NCT01636245",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01636245",
-      "retrievedAt": "2026-12-25T17:51:36.525Z",
+      "retrievedAt": "2026-12-26T16:54:20.010Z",
       "sourceUpdated": "2013-03-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174494,7 +174494,7 @@
     {
       "nctId": "NCT02451969",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02451969",
-      "retrievedAt": "2026-12-25T17:51:36.532Z",
+      "retrievedAt": "2026-12-26T16:54:20.036Z",
       "sourceUpdated": "2017-05-03",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174524,7 +174524,7 @@
     {
       "nctId": "NCT03526978",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03526978",
-      "retrievedAt": "2026-12-25T17:51:36.532Z",
+      "retrievedAt": "2026-12-26T16:54:20.284Z",
       "sourceUpdated": "2019-01-25",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174554,7 +174554,7 @@
     {
       "nctId": "NCT03822754",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03822754",
-      "retrievedAt": "2026-12-25T17:51:36.866Z",
+      "retrievedAt": "2026-12-26T16:54:20.284Z",
       "sourceUpdated": "2019-01-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174584,7 +174584,7 @@
     {
       "nctId": "NCT03822767",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03822767",
-      "retrievedAt": "2026-12-25T17:51:36.872Z",
+      "retrievedAt": "2026-12-26T16:54:20.310Z",
       "sourceUpdated": "2019-01-31",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174614,7 +174614,7 @@
     {
       "nctId": "NCT03853993",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03853993",
-      "retrievedAt": "2026-12-25T17:51:36.872Z",
+      "retrievedAt": "2026-12-26T16:54:20.561Z",
       "sourceUpdated": "2019-02-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174645,7 +174645,7 @@
     {
       "nctId": "NCT03859141",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03859141",
-      "retrievedAt": "2026-12-25T17:51:37.206Z",
+      "retrievedAt": "2026-12-26T16:54:20.561Z",
       "sourceUpdated": "2019-03-01",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174677,7 +174677,7 @@
     {
       "nctId": "NCT03909074",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03909074",
-      "retrievedAt": "2026-12-25T17:51:37.216Z",
+      "retrievedAt": "2026-12-26T16:54:20.586Z",
       "sourceUpdated": "2022-05-26",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174708,7 +174708,7 @@
     {
       "nctId": "NCT04386707",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04386707",
-      "retrievedAt": "2026-12-25T17:51:37.207Z",
+      "retrievedAt": "2026-12-26T16:54:20.836Z",
       "sourceUpdated": "2021-08-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174740,7 +174740,7 @@
     {
       "nctId": "NCT05245552",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05245552",
-      "retrievedAt": "2026-12-25T17:51:37.548Z",
+      "retrievedAt": "2026-12-26T16:54:20.837Z",
       "sourceUpdated": "2024-05-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174772,7 +174772,7 @@
     {
       "nctId": "NCT05386810",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05386810",
-      "retrievedAt": "2026-12-25T17:51:37.544Z",
+      "retrievedAt": "2026-12-26T16:54:20.866Z",
       "sourceUpdated": "2024-04-15",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174803,7 +174803,7 @@
     {
       "nctId": "NCT05431725",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05431725",
-      "retrievedAt": "2026-12-25T17:51:37.550Z",
+      "retrievedAt": "2026-12-26T16:54:21.117Z",
       "sourceUpdated": "2024-05-28",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174833,7 +174833,7 @@
     {
       "nctId": "NCT05850364",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05850364",
-      "retrievedAt": "2026-12-25T17:51:37.888Z",
+      "retrievedAt": "2026-12-26T16:54:21.112Z",
       "sourceUpdated": "2025-12-18",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174863,7 +174863,7 @@
     {
       "nctId": "NCT06049927",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06049927",
-      "retrievedAt": "2026-12-25T17:51:37.887Z",
+      "retrievedAt": "2026-12-26T16:54:21.140Z",
       "sourceUpdated": "2025-08-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174895,7 +174895,7 @@
     {
       "nctId": "NCT07211152",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07211152",
-      "retrievedAt": "2026-12-25T17:51:37.890Z",
+      "retrievedAt": "2026-12-26T16:54:21.386Z",
       "sourceUpdated": "2026-11-10",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174925,7 +174925,7 @@
     {
       "nctId": "NCT07357545",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT07357545",
-      "retrievedAt": "2026-12-25T17:51:38.226Z",
+      "retrievedAt": "2026-12-26T16:54:21.390Z",
       "sourceUpdated": "2026-01-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -174955,7 +174955,7 @@
     {
       "nctId": "NCT03181932",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03181932",
-      "retrievedAt": "2026-12-25T17:51:38.234Z",
+      "retrievedAt": "2026-12-26T16:54:21.419Z",
       "sourceUpdated": "2022-12-16",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -175972,7 +175972,7 @@
     {
       "nctId": "NCT04475432",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04475432",
-      "retrievedAt": "2026-12-25T17:51:38.226Z",
+      "retrievedAt": "2026-12-26T16:54:21.662Z",
       "sourceUpdated": "2023-12-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -176123,7 +176123,7 @@
     {
       "nctId": "NCT04784091",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04784091",
-      "retrievedAt": "2026-12-25T17:51:38.569Z",
+      "retrievedAt": "2026-12-26T16:54:21.666Z",
       "sourceUpdated": "2023-12-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -176337,7 +176337,7 @@
     {
       "nctId": "NCT02301156",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02301156",
-      "retrievedAt": "2026-12-25T17:51:38.572Z",
+      "retrievedAt": "2026-12-26T16:54:21.696Z",
       "sourceUpdated": "2022-05-20",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -177703,7 +177703,7 @@
     {
       "nctId": "NCT03277248",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03277248",
-      "retrievedAt": "2026-12-25T17:51:38.589Z",
+      "retrievedAt": "2026-12-26T16:54:21.938Z",
       "sourceUpdated": "2021-12-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -178620,7 +178620,7 @@
     {
       "nctId": "NCT03277261",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03277261",
-      "retrievedAt": "2026-12-25T17:51:38.912Z",
+      "retrievedAt": "2026-12-26T16:54:21.941Z",
       "sourceUpdated": "2021-12-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -179537,7 +179537,7 @@
     {
       "nctId": "NCT02143648",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02143648",
-      "retrievedAt": "2026-12-25T17:51:38.913Z",
+      "retrievedAt": "2026-12-26T16:54:21.972Z",
       "sourceUpdated": "2025-05-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -180596,7 +180596,7 @@
     {
       "nctId": "NCT02143973",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02143973",
-      "retrievedAt": "2026-12-25T17:51:38.923Z",
+      "retrievedAt": "2026-12-26T16:54:22.217Z",
       "sourceUpdated": "2025-05-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -181323,7 +181323,7 @@
     {
       "nctId": "NCT02174419",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02174419",
-      "retrievedAt": "2026-12-25T17:51:39.252Z",
+      "retrievedAt": "2026-12-26T16:54:22.217Z",
       "sourceUpdated": "2025-05-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -181461,7 +181461,7 @@
     {
       "nctId": "NCT02174432",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02174432",
-      "retrievedAt": "2026-12-25T17:51:39.259Z",
+      "retrievedAt": "2026-12-26T16:54:22.256Z",
       "sourceUpdated": "2025-05-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -181549,7 +181549,7 @@
     {
       "nctId": "NCT03497975",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03497975",
-      "retrievedAt": "2026-12-25T17:51:39.266Z",
+      "retrievedAt": "2026-12-26T16:54:22.494Z",
       "sourceUpdated": "2025-06-24",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -182826,7 +182826,7 @@
     {
       "nctId": "NCT03493685",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03493685",
-      "retrievedAt": "2026-12-25T17:51:39.600Z",
+      "retrievedAt": "2026-12-26T16:54:22.495Z",
       "sourceUpdated": "2026-04-17",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -184135,7 +184135,7 @@
     {
       "nctId": "NCT03762850",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03762850",
-      "retrievedAt": "2026-12-25T17:51:39.599Z",
+      "retrievedAt": "2026-12-26T16:54:22.534Z",
       "sourceUpdated": "2026-10-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -185426,7 +185426,7 @@
     {
       "nctId": "NCT02793128",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT02793128",
-      "retrievedAt": "2026-12-25T17:51:39.606Z",
+      "retrievedAt": "2026-12-26T16:54:22.769Z",
       "sourceUpdated": "2020-12-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -186101,7 +186101,7 @@
     {
       "nctId": "NCT05136898",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05136898",
-      "retrievedAt": "2026-12-25T17:51:39.932Z",
+      "retrievedAt": "2026-12-26T16:54:22.771Z",
       "sourceUpdated": "2024-09-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -186339,7 +186339,7 @@
     {
       "nctId": "NCT06331299",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06331299",
-      "retrievedAt": "2026-12-25T17:51:39.939Z",
+      "retrievedAt": "2026-12-26T16:54:22.808Z",
       "sourceUpdated": "2026-10-22",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -186648,7 +186648,7 @@
     {
       "nctId": "NCT00505219",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00505219",
-      "retrievedAt": "2026-12-25T17:51:39.947Z",
+      "retrievedAt": "2026-12-26T16:54:23.044Z",
       "sourceUpdated": "2019-10-21",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -186678,7 +186678,7 @@
     {
       "nctId": "NCT00719576",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT00719576",
-      "retrievedAt": "2026-12-25T17:51:40.268Z",
+      "retrievedAt": "2026-12-26T16:54:23.049Z",
       "sourceUpdated": "2021-05-12",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -187279,7 +187279,7 @@
     {
       "nctId": "NCT01483898",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT01483898",
-      "retrievedAt": "2026-12-25T17:51:40.282Z",
+      "retrievedAt": "2026-12-26T16:54:23.082Z",
       "sourceUpdated": "2021-05-27",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -187309,7 +187309,7 @@
     {
       "nctId": "NCT04545060",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT04545060",
-      "retrievedAt": "2026-12-25T17:51:40.288Z",
+      "retrievedAt": "2026-12-26T16:54:23.323Z",
       "sourceUpdated": "2022-11-07",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -188124,7 +188124,7 @@
     {
       "nctId": "NCT05614063",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT05614063",
-      "retrievedAt": "2026-12-25T17:51:40.604Z",
+      "retrievedAt": "2026-12-26T16:54:23.325Z",
       "sourceUpdated": "2026-05-14",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -188154,7 +188154,7 @@
     {
       "nctId": "NCT03995108",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03995108",
-      "retrievedAt": "2026-12-25T17:51:40.622Z",
+      "retrievedAt": "2026-12-26T16:54:23.359Z",
       "sourceUpdated": "2026-07-06",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -188184,7 +188184,7 @@
     {
       "nctId": "NCT03292952",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03292952",
-      "retrievedAt": "2026-12-25T17:51:40.623Z",
+      "retrievedAt": "2026-12-26T16:54:23.598Z",
       "sourceUpdated": "2021-06-30",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
@@ -188254,7 +188254,7 @@
     {
       "nctId": "NCT03460652",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT03460652",
-      "retrievedAt": "2026-12-25T17:51:40.945Z",
+      "retrievedAt": "2026-12-26T16:54:23.599Z",
       "sourceUpdated": "2021-07-19",
       "registryStatus": "COMPLETED",
       "registeredPhases": [
