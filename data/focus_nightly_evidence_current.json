@@ -2,8 +2,17 @@
   "applicationCrosswalkAsOf": "2026-11-07",
   "applicationCrosswalkState": "PARTIAL",
   "kind": "FOCUS_NIGHTLY_PRIMARY_SOURCE_MONITOR_NOT_FDA_PREDICTIONS",
-  "pacificDate": "2026-12-27",
-  "reassessmentQueue": [],
+  "pacificDate": "2026-12-28",
+  "reassessmentQueue": [
+    {
+      "action": "INDEPENDENT_PHASE_FIRST_SCIENCE_AND_FDA_REGULATORY_REVIEW",
+      "cycleId": "prax-ulixacaltamide",
+      "ncts": [
+        "NCT06087276"
+      ],
+      "reason": "NEW_OR_CHANGED_REGISTRY_EVIDENCE"
+    }
+  ],
   "researchPolicy": {
     "FDAOutcomeDetermined": false,
     "independentMedicalReviewComplete": false,
@@ -14,16 +23,16 @@
     "unchangedEvidenceNotNewValidation": true
   },
   "rosterSnapshotAsOf": "2026-12-23",
-  "runAtUTC": "2026-12-27T13:03:16.635100+00:00",
+  "runAtUTC": "2026-12-28T16:24:48.819641+00:00",
   "schemaVersion": 1,
   "sourceAuthority": "ClinicalTrials.gov API v2; exact-NCT public records",
   "sourceRecoveryQueue": [],
   "summary": {
     "applicationCycles": 23,
     "focusTrials": 32,
-    "newOrChangedEvidenceTrials": 0,
+    "newOrChangedEvidenceTrials": 2,
     "predictionProbabilitiesUpdated": 0,
-    "reassessmentQueueCycles": 0,
+    "reassessmentQueueCycles": 1,
     "scientificAssessmentsRevalidated": 0,
     "sourceRetrieved": 32,
     "sourceUnavailable": 0,
@@ -584,7 +593,7 @@
       ],
       "calibratedProbability": null,
       "company": "Praxis Precision Medicines, Inc.",
-      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
+      "delta": "REGISTRY_EVIDENCE_CHANGED",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://ir.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-provides-corporate-update-and-20",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
@@ -599,7 +608,7 @@
       "registryStatus": "RECRUITING",
       "registryUpdated": null,
       "scientificSignoff": false,
-      "sourceHash": "b57ce58f25185c4df8621a45c1b8297aab0b1925a73be435d0b21a552f1672e3",
+      "sourceHash": "f97eafe22cde54a8a29cce58d6546d2995899da3306406aa5481bdcbe6f6ed71",
       "sourceStatus": "OFFICIAL_REGISTRY_RETRIEVED",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06087276",
       "ticker": "PRAX"
@@ -790,7 +799,7 @@
       "applicationCycles": [],
       "calibratedProbability": null,
       "company": "Mirum Pharmaceuticals, Inc.",
-      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
+      "delta": "REGISTRY_EVIDENCE_CHANGED",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Announces-Primary-Endpoint-Met-in-Phase-3-EXPAND-Study-of-LIVMARLI-maralixibat-in-Ultra-Rare-Cholestatic-Liver-Diseases/default.aspx",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
@@ -805,7 +814,7 @@
       "registryStatus": "ACTIVE_NOT_RECRUITING",
       "registryUpdated": null,
       "scientificSignoff": false,
-      "sourceHash": "6d5d766fa2dda05b591d8b198b4ad89017d985309d033cc0455d6df08e0869f2",
+      "sourceHash": "fc8f952a561233cceccff5c935a8a4743ad17e65eb75297c57c224b1724b2536",
       "sourceStatus": "OFFICIAL_REGISTRY_RETRIEVED",
       "sourceUrl": "https://clinicaltrials.gov/study/NCT06553768",
       "ticker": "MIRM"
