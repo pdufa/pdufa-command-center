@@ -1,16 +1,41 @@
 {
-  "mode": "daily",
-  "started_at": "2026-12-27T10:12:39.449545+00:00",
+  "mode": "backfill",
+  "started_at": "2026-12-28T11:17:00.811178+00:00",
   "registry_companies": 717,
-  "pages": 5,
-  "studies_checked": 4038,
-  "matched_posted_results": 110,
-  "new_records": 0,
-  "new_record_details": [],
+  "pages": 51,
+  "studies_checked": 50440,
+  "matched_posted_results": 2523,
+  "new_records": 3,
+  "new_record_details": [
+    {
+      "ticker": "FLNA",
+      "drug": "Placebo | Simufilam",
+      "nct_id": "NCT05026177",
+      "results_posted_at": "2025-09-22",
+      "source_url": "https://clinicaltrials.gov/study/NCT05026177",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "FLNA",
+      "drug": "Placebo | Simufilam",
+      "nct_id": "NCT04994483",
+      "results_posted_at": "2025-05-25",
+      "source_url": "https://clinicaltrials.gov/study/NCT04994483",
+      "verification_status": "DRUG_IDENTITY_REVIEW"
+    },
+    {
+      "ticker": "FLNA",
+      "drug": "Simufilam",
+      "nct_id": "NCT05575076",
+      "results_posted_at": "2025-05-14",
+      "source_url": "https://clinicaltrials.gov/study/NCT05575076",
+      "verification_status": "REGISTERED_RESULTS_POSTED"
+    }
+  ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-27T10:12:44.520420+00:00",
-  "stored_results": 2528,
+  "finished_at": "2026-12-28T11:18:41.808685+00:00",
+  "stored_results": 2531,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
