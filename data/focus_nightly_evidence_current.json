@@ -2,17 +2,8 @@
   "applicationCrosswalkAsOf": "2026-11-07",
   "applicationCrosswalkState": "PARTIAL",
   "kind": "FOCUS_NIGHTLY_PRIMARY_SOURCE_MONITOR_NOT_FDA_PREDICTIONS",
-  "pacificDate": "2026-12-28",
-  "reassessmentQueue": [
-    {
-      "action": "INDEPENDENT_PHASE_FIRST_SCIENCE_AND_FDA_REGULATORY_REVIEW",
-      "cycleId": "prax-ulixacaltamide",
-      "ncts": [
-        "NCT06087276"
-      ],
-      "reason": "NEW_OR_CHANGED_REGISTRY_EVIDENCE"
-    }
-  ],
+  "pacificDate": "2026-12-29",
+  "reassessmentQueue": [],
   "researchPolicy": {
     "FDAOutcomeDetermined": false,
     "independentMedicalReviewComplete": false,
@@ -23,16 +14,16 @@
     "unchangedEvidenceNotNewValidation": true
   },
   "rosterSnapshotAsOf": "2026-12-23",
-  "runAtUTC": "2026-12-28T16:24:48.819641+00:00",
+  "runAtUTC": "2026-12-29T14:55:13.937305+00:00",
   "schemaVersion": 1,
   "sourceAuthority": "ClinicalTrials.gov API v2; exact-NCT public records",
   "sourceRecoveryQueue": [],
   "summary": {
     "applicationCycles": 23,
     "focusTrials": 32,
-    "newOrChangedEvidenceTrials": 2,
+    "newOrChangedEvidenceTrials": 0,
     "predictionProbabilitiesUpdated": 0,
-    "reassessmentQueueCycles": 1,
+    "reassessmentQueueCycles": 0,
     "scientificAssessmentsRevalidated": 0,
     "sourceRetrieved": 32,
     "sourceUnavailable": 0,
@@ -593,7 +584,7 @@
       ],
       "calibratedProbability": null,
       "company": "Praxis Precision Medicines, Inc.",
-      "delta": "REGISTRY_EVIDENCE_CHANGED",
+      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://ir.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-provides-corporate-update-and-20",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
@@ -799,7 +790,7 @@
       "applicationCycles": [],
       "calibratedProbability": null,
       "company": "Mirum Pharmaceuticals, Inc.",
-      "delta": "REGISTRY_EVIDENCE_CHANGED",
+      "delta": "NO_REGISTRY_EVIDENCE_CHANGE",
       "fdaOutcome": "NOT_ADJUDICATED",
       "issuerEvidenceUrlAsRecorded": "https://ir.mirumpharma.com/news/news-details/2026/Mirum-Pharmaceuticals-Announces-Primary-Endpoint-Met-in-Phase-3-EXPAND-Study-of-LIVMARLI-maralixibat-in-Ultra-Rare-Cholestatic-Liver-Diseases/default.aspx",
       "issuerEvidenceVerification": "NOT_CHECKED_IN_REGISTRY_MONITOR",
