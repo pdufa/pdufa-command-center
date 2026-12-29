@@ -1,41 +1,25 @@
 {
-  "mode": "backfill",
-  "started_at": "2026-12-28T11:17:00.811178+00:00",
+  "mode": "daily",
+  "started_at": "2026-12-29T10:49:49.038937+00:00",
   "registry_companies": 717,
-  "pages": 51,
-  "studies_checked": 50440,
-  "matched_posted_results": 2523,
-  "new_records": 3,
+  "pages": 5,
+  "studies_checked": 4040,
+  "matched_posted_results": 111,
+  "new_records": 1,
   "new_record_details": [
     {
-      "ticker": "FLNA",
-      "drug": "Placebo | Simufilam",
-      "nct_id": "NCT05026177",
-      "results_posted_at": "2025-09-22",
-      "source_url": "https://clinicaltrials.gov/study/NCT05026177",
+      "ticker": "KPTI",
+      "drug": "Matching placebo for selinexor | Selinexor",
+      "nct_id": "NCT03555422",
+      "results_posted_at": "2026-12-28",
+      "source_url": "https://clinicaltrials.gov/study/NCT03555422",
       "verification_status": "DRUG_IDENTITY_REVIEW"
-    },
-    {
-      "ticker": "FLNA",
-      "drug": "Placebo | Simufilam",
-      "nct_id": "NCT04994483",
-      "results_posted_at": "2025-05-25",
-      "source_url": "https://clinicaltrials.gov/study/NCT04994483",
-      "verification_status": "DRUG_IDENTITY_REVIEW"
-    },
-    {
-      "ticker": "FLNA",
-      "drug": "Simufilam",
-      "nct_id": "NCT05575076",
-      "results_posted_at": "2025-05-14",
-      "source_url": "https://clinicaltrials.gov/study/NCT05575076",
-      "verification_status": "REGISTERED_RESULTS_POSTED"
     }
   ],
   "complete": true,
   "errors": [],
-  "finished_at": "2026-12-28T11:18:41.808685+00:00",
-  "stored_results": 2531,
+  "finished_at": "2026-12-29T10:49:55.358835+00:00",
+  "stored_results": 2532,
   "unpublished_partial_rows": 0,
   "status": "COMPLETE"
 }
