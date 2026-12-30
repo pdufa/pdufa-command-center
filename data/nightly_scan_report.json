@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T10:50:28.575660+00:00",
-  "latest_run_id": 52500776799,
-  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52500776799",
-  "latest_run_started_at_utc": "2026-12-29T10:26:20Z",
+  "updated_at_utc": "2026-12-30T10:44:01.915566+00:00",
+  "latest_run_id": 52729511441,
+  "latest_run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52729511441",
+  "latest_run_started_at_utc": "2026-12-30T10:19:28Z",
   "latest_run_conclusion": null,
   "scope": "CLINICAL_POOL_PIPELINE_AND_PHASE3_RESULTS_COLLECTORS_ONLY",
   "status": "PARTIAL",
   "verification": {
-    "checked_at_utc": "2026-12-29T10:50:28.575680+00:00",
+    "checked_at_utc": "2026-12-30T10:44:01.915584+00:00",
     "artifact_integrity": "PASS",
     "all_source_coverage": "NOT_VERIFIED",
     "description": "Archived clinical reports checked against source-state JSON; no independent FDA/SEC/issuer/market verification."
@@ -19,76 +19,67 @@
       "label": "PIPELINE \u2014 trial inventory",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 52500776799,
+      "run_id": 52729511441,
       "new_records": null,
-      "changed_trials_this_execution": 126,
+      "changed_trials_this_execution": 47,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_checked": 717,
         "companies_due": 717,
-        "tracked_trials_checked": 11809,
-        "tracked_trials_total": 11809,
+        "tracked_trials_checked": 11812,
+        "tracked_trials_total": 11812,
         "registry_companies": 717,
         "companies_with_warnings": 0,
         "tracked_trials_with_warnings": 0
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-29T10:31:05.595081+00:00",
+      "collected_at_utc": "2026-12-30T10:24:22.400331+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52500776799"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52729511441"
     },
     {
       "scan": "3",
       "label": "PIPELINE \u2014 clinical enrichment",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 52500776799,
+      "run_id": 52729511441,
       "new_records": null,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 15492,
-        "matched_trials": 3720,
+        "studies_checked": 15500,
+        "matched_trials": 3721,
         "registry_companies": 717,
         "market_cap_source_unavailable": 421
       },
       "collector_status": "COMPLETE WITH WARNINGS",
-      "collected_at_utc": "2026-12-29T10:49:22.978182+00:00",
+      "collected_at_utc": "2026-12-30T10:42:38.449065+00:00",
       "new_record_details": [],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52500776799"
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52729511441"
     },
     {
       "scan": "4",
       "label": "FOCUS \u2014 published Phase 3 results",
       "status": "PARTIAL",
       "artifact_integrity": "PASS",
-      "run_id": 52500776799,
-      "new_records": 1,
+      "run_id": 52729511441,
+      "new_records": 0,
       "changed_trials_this_execution": null,
       "errors_count": 0,
       "issues": [],
       "metrics": {
         "companies_due": 717,
-        "studies_checked": 4040,
-        "matched_posted_results": 111,
+        "studies_checked": 4030,
+        "matched_posted_results": 115,
         "registry_companies": 717
       },
       "collector_status": "COMPLETE",
-      "collected_at_utc": "2026-12-29T10:49:55.416112+00:00",
-      "new_record_details": [
-        {
-          "ticker": "KPTI",
-          "drug": "Matching placebo for selinexor | Selinexor",
-          "nct_id": "NCT03555422",
-          "results_posted_at": "2026-12-28",
-          "source_url": "https://clinicaltrials.gov/study/NCT03555422",
-          "verification_status": "DRUG_IDENTITY_REVIEW"
-        }
-      ],
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52500776799"
+      "collected_at_utc": "2026-12-30T10:43:18.104696+00:00",
+      "new_record_details": [],
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52729511441"
     }
   ],
   "metrics": {
@@ -105,6 +96,16 @@
     "issuer/program identity and complete source coverage audit"
   ],
   "history": [
+    {
+      "run_id": 52729511441,
+      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52729511441",
+      "started_at_utc": "2026-12-30T10:19:28Z",
+      "run_conclusion": null,
+      "status": "PARTIAL",
+      "new_records": null,
+      "changed_trials": null,
+      "errors": 0
+    },
     {
       "run_id": 52500776799,
       "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/52500776799",
@@ -394,16 +395,6 @@
       "new_records": null,
       "changed_trials": null,
       "errors": 0
-    },
-    {
-      "run_id": 46423536874,
-      "run_url": "https://github.com/pdufa/pdufa-command-center/actions/runs/46423536874",
-      "started_at_utc": "2026-11-30T12:57:08Z",
-      "run_conclusion": null,
-      "status": "FAILED",
-      "new_records": null,
-      "changed_trials": null,
-      "errors": 1
     }
   ]
 }
